@@ -4,8 +4,8 @@
     - stdin: "2\n3\n9"
       stdout: "De hond is rustig.\n"
   - testcases:
-    - stdin: "2\n3\n4"
-      stdout: "De hond is rustig.\n"
+    - stdin: "2\n3\n6"
+      stdout: "De hond is agressief.\n"
   - testcases:
     - stdin: "2\n3\n1"
       stdout: "De hond is agressief.\n"

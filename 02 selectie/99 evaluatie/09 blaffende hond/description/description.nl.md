@@ -9,6 +9,8 @@ Schrijf een programma dat eerst vraagt naar a, het aantal minuten dat de hond ag
 
 Vraag vervolgens op welke minuut van de dag de postbode langskomt. Geef vervolgens weer of de hond al dan niet agressief zal zijn.
 
+Als de postbode op het einde van een rustige of agressieve periode langskomt, dan geef je die gemoedstoestand weer.
+
 #### Voorbeelden
 
 Indien de hond `2` minuten agressief is en `3` minuten rustig, en de postbode komt langs op minuut `9`, dan verschijnt er:
@@ -16,7 +18,12 @@ Indien de hond `2` minuten agressief is en `3` minuten rustig, en de postbode ko
 De hond is rustig.
 ```
 
-Indien de hond `2` minuten agressief is en `3` minuten rustig, en de postbode komt langs op minuut `4`, dan verschijnt er:
+Indien de hond `2` minuten agressief is en `3` minuten rustig, en de postbode komt langs op minuut `6`, dan verschijnt er:
 ```
 De hond is agressief.
+```
+
+Indien de hond `2` minuten agressief is en `3` minuten rustig, en de postbode komt langs op minuut `5`, dan verschijnt er:
+```
+De hond is rustig.
 ```
