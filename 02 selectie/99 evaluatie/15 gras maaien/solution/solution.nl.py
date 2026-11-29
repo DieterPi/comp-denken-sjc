@@ -6,4 +6,4 @@ if n < m:
 else:
     opt = 2 * (m - 1)
 
-print(f"Mikro moet zijn grasmaaier {opt} keer draaien.")
+print(f"Mirko moet zijn grasmaaier {opt} keer draaien.")

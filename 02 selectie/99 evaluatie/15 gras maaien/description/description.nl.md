@@ -15,17 +15,17 @@ Schrijf een programma dat vraagt naar het aantal rijen en het aantal kolommen en
 
 Bij een tuin van `3` rijen en `4` kolommen verschijnt:
 ```
-Mikro moet zijn grasmaaier 4 keer draaien.
+Mirko moet zijn grasmaaier 4 keer draaien.
 ```
 
 Bij een tuin van `4` rijen en `3` kolommen verschijnt:
 ```
-Mikro moet zijn grasmaaier 4 keer draaien.
+Mirko moet zijn grasmaaier 4 keer draaien.
 ```
 
 Bij een tuin van `5` rijen en `8` kolommen verschijnt:
 ```
-Mikro moet zijn grasmaaier 8 keer draaien.
+Mirko moet zijn grasmaaier 8 keer draaien.
 ```
 
 {: .callout.callout-info}
