@@ -12,7 +12,7 @@ Bij invoer `156` verschijnt er:
 
 Bij invoer `351` verschijnt er:
 ```
-513
+513 is groter dan 351
 ```
 
 Bij invoer `330` verschijnt er:
