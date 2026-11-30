@@ -11,7 +11,7 @@ A, B en C liggen op eenzelfde rechte.
 ```
 
 
-Als ❘AB❘ = `15`, ❘BC❘ = `19` en ❘AD❘ = `10` dan verschijnt er: 
+Als ❘AB❘ = `15`, ❘BC❘ = `19` en ❘AC❘ = `10` dan verschijnt er: 
 ```
 A, B en C liggen niet op eenzelfde rechte.
 ```
