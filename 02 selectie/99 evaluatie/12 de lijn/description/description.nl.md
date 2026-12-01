@@ -6,15 +6,13 @@ Een individueel ticket kost € 3, terwijl een **tien**-rittenkaart € 22 kost.
 
 ## Opgave
 
-Schrijf een programma dat vraagt hoeveel ritten je die dag zult maken. Bereken de prijs van beide mogelijkheden en bepaal welk vervoerbewijs het goedkoopst is.
-
-Bij gelijke prijzen kies je voor de losse tickets.
+Schrijf een programma dat vraagt hoeveel ritten je die dag zult maken. Bepaal nadien welke combinatie van tickets het goedkoopst is.
 
 #### Voorbeelden
 
 De invoer `3` levert als uitvoer
 ```
-Totale kostprijs: € 3
+Totale kostprijs: € 9
 Hierbij koop je 3 keer een ticket van € 3 en 0 keer een ticket van € 22.
 ```
 
