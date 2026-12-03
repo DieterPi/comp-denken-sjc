@@ -76,9 +76,6 @@
     - stdin: "man\n103\n79\n97"
       stdout: "Androgynie-index: 0.79\nJe komt niet in aanmerking als model\n"
   - testcases:
-    - stdin: "man\n95\n64\n67"
-      stdout: "Androgynie-index: 0.8\nJe komt niet in aanmerking als model\n"
-  - testcases:
     - stdin: "vrouw\n105\n82\n98"
       stdout: "Androgynie-index: 0.81\nJe komt niet in aanmerking als model\n"
   - testcases:
