@@ -1,0 +1,62 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '153'
+      stdout: "153 is narcistisch.\n"
+  - testcases:
+    - stdin: '173'
+      stdout: "173 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '202'
+      stdout: "202 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '307'
+      stdout: "307 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '334'
+      stdout: "334 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '358'
+      stdout: "358 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '370'
+      stdout: "370 is narcistisch.\n"
+  - testcases:
+    - stdin: '371'
+      stdout: "371 is narcistisch.\n"
+  - testcases:
+    - stdin: '407'
+      stdout: "407 is narcistisch.\n"
+  - testcases:
+    - stdin: '597'
+      stdout: "597 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '627'
+      stdout: "627 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '703'
+      stdout: "703 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '704'
+      stdout: "704 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '720'
+      stdout: "720 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '731'
+      stdout: "731 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '748'
+      stdout: "748 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '763'
+      stdout: "763 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '837'
+      stdout: "837 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '879'
+      stdout: "879 is niet narcistisch.\n"
+  - testcases:
+    - stdin: '892'
+      stdout: "892 is niet narcistisch.\n"
