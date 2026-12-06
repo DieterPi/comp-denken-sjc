@@ -1,6 +1,6 @@
 Bedrijven die AI gebruiken, betalen per *token* (ongeveer 3/4 van een woord). Ze betalen voor de tekst die ze opsturen (input) en voor het antwoord dat de AI schrijft (output). De prijzen worden altijd weergegeven per 1 miljoen (1 000 000) tokens.
 
-![Foto door Aerps.com on Unsplash.](media/aerps-com.jpg "Foto door Aerps.com on Unsplash."){:data-caption="Foto door Aerps.com on Unsplash." height="200px"}
+![Foto door Aerps.com on Unsplash.](media/aerps-com.jpg "Foto door Aerps.com on Unsplash."){:data-caption="Foto door Aerps.com on Unsplash." height="350px"}
 
 Er zijn heel wat verschillende modellen, maar stel dat je de keuze hebt tussen:
 
