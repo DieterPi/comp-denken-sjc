@@ -10,5 +10,5 @@ if som == getal:
     label = "narcistisch"
 else:
     label = "niet narcistisch"
-print()
+
 print(f"{getal} is {label}.")
