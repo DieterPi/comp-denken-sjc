@@ -11,5 +11,5 @@ if getal % som == 0:
     label = "een"
 else:
     label = "geen"
-print()    
+
 print(f"{getal} is {label} harshadgetal.")
