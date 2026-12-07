@@ -1,8 +1,8 @@
 Bij IKEA schrijf je in de toonzaal op welke producten je wil kopen. Grote meubels haal je daarna zelf op in het zelfbedieningsmagazijn. Elk product heeft een artikelnummer van de vorm `123.456.78`, en op het kaartje bij het product staat in welke gang en welk vak je het kan ophalen.
 
-![Tekening gegenereerd met behulp van ChatGPT (dec 2026).](media/ikea_light.png "Tekening gegenereerd met behulp van ChatGPT (dec 2026)."){:data-caption="Tekening gegenereerd met behulp van ChatGPT (dec 2026)." .light-only height="240px"}
+![Tekening gegenereerd met behulp van ChatGPT (dec 2026).](media/ikea_light.png "Tekening gegenereerd met behulp van ChatGPT (dec 2026)."){:data-caption="Tekening gegenereerd met behulp van ChatGPT (dec 2026)." .light-only height="200px"}
 
-![Tekening gegenereerd met behulp van ChatGPT (dec 2026).](media/ikea_dark.png "Tekening gegenereerd met behulp van ChatGPT (dec 2026)."){:data-caption="Tekening gegenereerd met behulp van ChatGPT (dec 2026)." .dark-only height="240px"}
+![Tekening gegenereerd met behulp van ChatGPT (dec 2026).](media/ikea_dark.png "Tekening gegenereerd met behulp van ChatGPT (dec 2026)."){:data-caption="Tekening gegenereerd met behulp van ChatGPT (dec 2026)." .dark-only height="200px"}
 
 ## Opgave
 
