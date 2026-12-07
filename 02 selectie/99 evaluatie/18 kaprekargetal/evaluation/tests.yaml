@@ -1,0 +1,62 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '13'
+      stdout: "13 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '15'
+      stdout: "15 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '19'
+      stdout: "19 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '22'
+      stdout: "22 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '25'
+      stdout: "25 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '29'
+      stdout: "29 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '38'
+      stdout: "38 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '39'
+      stdout: "39 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '42'
+      stdout: "42 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '45'
+      stdout: "45 is een Kaprekargetal.\n"
+  - testcases:
+    - stdin: '52'
+      stdout: "52 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '54'
+      stdout: "54 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '55'
+      stdout: "55 is een Kaprekargetal.\n"
+  - testcases:
+    - stdin: '57'
+      stdout: "57 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '73'
+      stdout: "73 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '75'
+      stdout: "75 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '85'
+      stdout: "85 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '87'
+      stdout: "87 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '91'
+      stdout: "91 is geen Kaprekargetal.\n"
+  - testcases:
+    - stdin: '99'
+      stdout: "99 is een Kaprekargetal.\n"

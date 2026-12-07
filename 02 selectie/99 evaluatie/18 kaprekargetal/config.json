@@ -1,17 +1,21 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "output"
-  },
   "description": {
     "names": {
-      "nl": "Viaduct (oefening)"
+      "nl": "Kaprekargetal"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "Sequentie",
+    "Modulo",
+    "Gehele deling"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "22eN74_JBPVu5kGeS7fSkgijjaFRmaZIyrEwN35qbsfPrnI-WXNBvjtj9pqyz93A",
