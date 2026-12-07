@@ -8,5 +8,5 @@ if deel1 + deel2 == getal:
     label = "een"
 else:
     label = "geen"
-print()
+
 print(f"{getal} is {label} Kaprekargetal.")

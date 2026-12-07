@@ -4,9 +4,9 @@ Men neemt eerst het kwadraat van het getal en als men vervolgens dit kwadraat ka
 
 Er geldt bijvoorbeeld dat 45 een Kaprekargetal is, want 45² = 2025 en 20 + 25 = 45.
 
-![Afbeelding gegeneerd door ChatGPT 8-11-2026.](media/kaprekar_light.png "Afbeelding gegenereerd door ChatGPT 8-11-2026."){:data-caption="Afbeelding gegeneerd door ChatGPT 8-11-2026." height="250px" .light-only}
+![Dattathreya Ramachandra Kaprekar, een Indiaas wiskundige.](media/kaprekar_light.png "Dattathreya Ramachandra Kaprekar, een Indiaas wiskundige."){:data-caption="Dattathreya Ramachandra Kaprekar, een Indiaas wiskundige." height="250px" .light-only}
 
-![Afbeelding gegeneerd door ChatGPT 8-11-2026.](media/kaprekar_dark.png "Afbeelding gegenereerd door ChatGPT 8-11-2026."){:data-caption="Afbeelding gegeneerd door ChatGPT 8-11-2026." height="250" .dark-only}
+![Dattathreya Ramachandra Kaprekar, een Indiaas wiskundige.](media/kaprekar_dark.png "Dattathreya Ramachandra Kaprekar, een Indiaas wiskundige."){:data-caption="Dattathreya Ramachandra Kaprekar, een Indiaas wiskundige." height="250" .dark-only}
 
 ## Opgave
 
