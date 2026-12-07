@@ -1,0 +1,62 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: "BORKHOLM\n802.758.87\nA\n14"
+      stdout: "BORKHOLM (art. 802.758.87)\nOp te halen bij A14.\n"
+  - testcases:
+    - stdin: "SKOGLIDEN\n491.305.62\nK\n7"
+      stdout: "SKOGLIDEN (art. 491.305.62)\nOp te halen bij K7.\n"
+  - testcases:
+    - stdin: "FJÄLLBO\n203.611.45\nC\n22"
+      stdout: "FJÄLLBO (art. 203.611.45)\nOp te halen bij C22.\n"
+  - testcases:
+    - stdin: "TROSSEN\n004.218.36\nF\n3"
+      stdout: "TROSSEN (art. 004.218.36)\nOp te halen bij F3.\n"
+  - testcases:
+    - stdin: "LINDBACKA\n695.042.18\nB\n31"
+      stdout: "LINDBACKA (art. 695.042.18)\nOp te halen bij B31.\n"
+  - testcases:
+    - stdin: "KVARNSTEN\n350.877.09\nM\n18"
+      stdout: "KVARNSTEN (art. 350.877.09)\nOp te halen bij M18.\n"
+  - testcases:
+    - stdin: "ÖSTERVIK\n127.390.54\nD\n9"
+      stdout: "ÖSTERVIK (art. 127.390.54)\nOp te halen bij D9.\n"
+  - testcases:
+    - stdin: "GRÖNHAGA\n780.156.23\nH\n26"
+      stdout: "GRÖNHAGA (art. 780.156.23)\nOp te halen bij H26.\n"
+  - testcases:
+    - stdin: "SANDSKÄR\n062.904.71\nE\n12"
+      stdout: "SANDSKÄR (art. 062.904.71)\nOp te halen bij E12.\n"
+  - testcases:
+    - stdin: "BJÖRKNÄS\n418.533.80\nL\n5"
+      stdout: "BJÖRKNÄS (art. 418.533.80)\nOp te halen bij L5.\n"
+  - testcases:
+    - stdin: "HAVSBRIS\n907.214.66\nG\n37"
+      stdout: "HAVSBRIS (art. 907.214.66)\nOp te halen bij G37.\n"
+  - testcases:
+    - stdin: "MOSSLUND\n305.012.09\nJ\n1"
+      stdout: "MOSSLUND (art. 305.012.09)\nOp te halen bij J1.\n"
+  - testcases:
+    - stdin: "STENVIKEN\n561.788.42\nN\n20"
+      stdout: "STENVIKEN (art. 561.788.42)\nOp te halen bij N20.\n"
+  - testcases:
+    - stdin: "TALLDUNGE\n849.067.15\nP\n11"
+      stdout: "TALLDUNGE (art. 849.067.15)\nOp te halen bij P11.\n"
+  - testcases:
+    - stdin: "ÄNGSLYCKA\n036.495.27\nR\n29"
+      stdout: "ÄNGSLYCKA (art. 036.495.27)\nOp te halen bij R29.\n"
+  - testcases:
+    - stdin: "VINTERGÅRD\n274.820.93\nS\n8"
+      stdout: "VINTERGÅRD (art. 274.820.93)\nOp te halen bij S8.\n"
+  - testcases:
+    - stdin: "BRYGGHUS\n612.349.04\nT\n16"
+      stdout: "BRYGGHUS (art. 612.349.04)\nOp te halen bij T16.\n"
+  - testcases:
+    - stdin: "NORRHOLM\n958.103.38\nV\n24"
+      stdout: "NORRHOLM (art. 958.103.38)\nOp te halen bij V24.\n"
+  - testcases:
+    - stdin: "KLIPPAN\n180.672.51\nW\n2"
+      stdout: "KLIPPAN (art. 180.672.51)\nOp te halen bij W2.\n"
+  - testcases:
+    - stdin: "SJÖBODA\n523.986.70\nZ\n33"
+      stdout: "SJÖBODA (art. 523.986.70)\nOp te halen bij Z33.\n"
