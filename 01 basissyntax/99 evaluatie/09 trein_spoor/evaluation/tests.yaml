@@ -1,0 +1,62 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: "IC\n2512\n14\n27\n5"
+      stdout: "IC-2512 vertrekt om 14:27 van spoor 5.\n"
+  - testcases:
+    - stdin: "L\n3961\n13\n05\n12"
+      stdout: "L-3961 vertrekt om 13:05 van spoor 12.\n"
+  - testcases:
+    - stdin: "IC\n1838\n17\n42\n3"
+      stdout: "IC-1838 vertrekt om 17:42 van spoor 3.\n"
+  - testcases:
+    - stdin: "P\n7015\n16\n58\n8"
+      stdout: "P-7015 vertrekt om 16:58 van spoor 8.\n"
+  - testcases:
+    - stdin: "S\n1971\n17\n03\n2"
+      stdout: "S-1971 vertrekt om 17:03 van spoor 2.\n"
+  - testcases:
+    - stdin: "IC\n2134\n19\n16\n11"
+      stdout: "IC-2134 vertrekt om 19:16 van spoor 11.\n"
+  - testcases:
+    - stdin: "L\n4527\n15\n50\n1"
+      stdout: "L-4527 vertrekt om 15:50 van spoor 1.\n"
+  - testcases:
+    - stdin: "IC\n3405\n12\n00\n6"
+      stdout: "IC-3405 vertrekt om 12:00 van spoor 6.\n"
+  - testcases:
+    - stdin: "P\n8241\n16\n34\n14"
+      stdout: "P-8241 vertrekt om 16:34 van spoor 14.\n"
+  - testcases:
+    - stdin: "S\n2068\n10\n47\n4"
+      stdout: "S-2068 vertrekt om 10:47 van spoor 4.\n"
+  - testcases:
+    - stdin: "L\n1182\n21\n09\n7"
+      stdout: "L-1182 vertrekt om 21:09 van spoor 7.\n"
+  - testcases:
+    - stdin: "IC\n4410\n18\n25\n9"
+      stdout: "IC-4410 vertrekt om 18:25 van spoor 9.\n"
+  - testcases:
+    - stdin: "IC\n2903\n10\n08\n15"
+      stdout: "IC-2903 vertrekt om 10:08 van spoor 15.\n"
+  - testcases:
+    - stdin: "L\n6612\n23\n01\n2"
+      stdout: "L-6612 vertrekt om 23:01 van spoor 2.\n"
+  - testcases:
+    - stdin: "P\n7348\n17\n07\n10"
+      stdout: "P-7348 vertrekt om 17:07 van spoor 10.\n"
+  - testcases:
+    - stdin: "S\n3317\n13\n38\n22"
+      stdout: "S-3317 vertrekt om 13:38 van spoor 22.\n"
+  - testcases:
+    - stdin: "IC\n1607\n11\n30\n13"
+      stdout: "IC-1607 vertrekt om 11:30 van spoor 13.\n"
+  - testcases:
+    - stdin: "L\n5094\n19\n59\n3"
+      stdout: "L-5094 vertrekt om 19:59 van spoor 3.\n"
+  - testcases:
+    - stdin: "IC\n3721\n11\n14\n18"
+      stdout: "IC-3721 vertrekt om 11:14 van spoor 18.\n"
+  - testcases:
+    - stdin: "P\n8506\n18\n52\n6"
+      stdout: "P-8506 vertrekt om 18:52 van spoor 6.\n"
