@@ -7,9 +7,15 @@ Er geldt bijvoorbeeld dat 153 narcistisch is, omdat 1³ + 5³ + 3³ = 1 + 125 + 
 ## Opgave
 Schrijf een programma dat een getal van drie cijfers aan de gebruiker vraagt. Vervolgens bereken je of dit getal narcistisch is.
 
-#### Voorbeeld
+#### Voorbeelden
 
-Bij invoer 153 verschijnt er:
+Bij invoer `153` verschijnt er:
 ```
 153 is narcistisch.
+```
+
+Bij invoer `173` verschijnt er:
+
+```
+173 is niet narcistisch.
 ```
