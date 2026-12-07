@@ -1,0 +1,62 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '1384'
+      stdout: "1384 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '1666'
+      stdout: "1666 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '1729'
+      stdout: "1729 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '1890'
+      stdout: "1890 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '2264'
+      stdout: "2264 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '2632'
+      stdout: "2632 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '3008'
+      stdout: "3008 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '3441'
+      stdout: "3441 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '4748'
+      stdout: "4748 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '5003'
+      stdout: "5003 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '5094'
+      stdout: "5094 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '5137'
+      stdout: "5137 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '6493'
+      stdout: "6493 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '6735'
+      stdout: "6735 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '7000'
+      stdout: "7000 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '7038'
+      stdout: "7038 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '9103'
+      stdout: "9103 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '9180'
+      stdout: "9180 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '9341'
+      stdout: "9341 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '9442'
+      stdout: "9442 is geen harshadgetal.\n"
