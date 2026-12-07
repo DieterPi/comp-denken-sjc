@@ -8,7 +8,7 @@ Er zijn heel wat verschillende modellen, maar stel dat je de keuze hebt tussen:
 
   waarbij invoer \$ 5,00 en uitvoer \$ 15,00 per één miljoen tokens kost
 
-- **Claude Opus 5.5**
+- **Claude Opus 5.6**
   
   waarbij invoer \$ 4,00 en uitvoer \$ 20,00 per één miljoen tokens kost
 
