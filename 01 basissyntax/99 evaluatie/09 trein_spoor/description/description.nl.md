@@ -5,7 +5,7 @@ In elk Belgisch station hangt een vertrekbord. Daarop staat voor elke trein het 
 - `P`: een piekuurtrein, die alleen tijdens de spits rijdt;
 - `S`: een voorstadstrein rond de grote steden.
 
-![De NMBS-app.](media/nmbs.png "De NMBS-app."){:data-caption="De NMBS-app." height="200px"}
+![De NMBS-app.](media/nmbs.png "De NMBS-app."){:data-caption="De NMBS-app." height="150px"}
 
 ## Opgave
 
