@@ -1,17 +1,21 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "output"
-  },
   "description": {
     "names": {
-      "nl": "Magic-8-ball (oefening)"
+      "nl": "Münchhausensom"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "modulo",
+    "gehele deling",
+    "selectie"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "wP8YptE4v8S_YnZf8uHi3bjqrneyqncXc46SIMIt4-w4NUGYDD6yDuktKjZjCK9a",

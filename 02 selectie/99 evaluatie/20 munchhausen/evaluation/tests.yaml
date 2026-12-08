@@ -1,0 +1,62 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '1000'
+      stdout: "De Münchhausensom is 1\n"
+  - testcases:
+    - stdin: '1384'
+      stdout: "De Münchhausensom is 16777500\n"
+  - testcases:
+    - stdin: '1666'
+      stdout: "De Münchhausensom is 139969\n"
+  - testcases:
+    - stdin: '2105'
+      stdout: "De Münchhausensom is 3130\n"
+  - testcases:
+    - stdin: '2264'
+      stdout: "De Münchhausensom is 46920\n"
+  - testcases:
+    - stdin: '2632'
+      stdout: "De Münchhausensom is 46691\n"
+  - testcases:
+    - stdin: '3008'
+      stdout: "De Münchhausensom is 16777243\n"
+  - testcases:
+    - stdin: '3435'
+      stdout: "De Münchhausensom is 3435\n"
+  - testcases:
+    - stdin: '3441'
+      stdout: "De Münchhausensom is 540\n"
+  - testcases:
+    - stdin: '4685'
+      stdout: "De Münchhausensom is 16827253\n"
+  - testcases:
+    - stdin: '4748'
+      stdout: "De Münchhausensom is 17601271\n"
+  - testcases:
+    - stdin: '5137'
+      stdout: "De Münchhausensom is 826696\n"
+  - testcases:
+    - stdin: '6493'
+      stdout: "De Münchhausensom is 387467428\n"
+  - testcases:
+    - stdin: '6735'
+      stdout: "De Münchhausensom is 873351\n"
+  - testcases:
+    - stdin: '7038'
+      stdout: "De Münchhausensom is 17600786\n"
+  - testcases:
+    - stdin: '8910'
+      stdout: "De Münchhausensom is 404197706\n"
+  - testcases:
+    - stdin: '9103'
+      stdout: "De Münchhausensom is 387420517\n"
+  - testcases:
+    - stdin: '9341'
+      stdout: "De Münchhausensom is 387420773\n"
+  - testcases:
+    - stdin: '9442'
+      stdout: "De Münchhausensom is 387421005\n"
+  - testcases:
+    - stdin: '9865'
+      stdout: "De Münchhausensom is 404247486\n"
