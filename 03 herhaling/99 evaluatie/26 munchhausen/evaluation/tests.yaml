@@ -1,0 +1,62 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '1'
+      stdout: "Münchhausensom: 1\nDit is een Münchhausengetal!\n"
+  - testcases:
+    - stdin: '3'
+      stdout: "Münchhausensom: 27\n"
+  - testcases:
+    - stdin: '6'
+      stdout: "Münchhausensom: 46656\n"
+  - testcases:
+    - stdin: '42'
+      stdout: "Münchhausensom: 260\n"
+  - testcases:
+    - stdin: '71'
+      stdout: "Münchhausensom: 823544\n"
+  - testcases:
+    - stdin: '124'
+      stdout: "Münchhausensom: 261\n"
+  - testcases:
+    - stdin: '170'
+      stdout: "Münchhausensom: 823544\n"
+  - testcases:
+    - stdin: '838'
+      stdout: "Münchhausensom: 33554459\n"
+  - testcases:
+    - stdin: '1000'
+      stdout: "Münchhausensom: 1\n"
+  - testcases:
+    - stdin: '1666'
+      stdout: "Münchhausensom: 139969\n"
+  - testcases:
+    - stdin: '2105'
+      stdout: "Münchhausensom: 3130\n"
+  - testcases:
+    - stdin: '3435'
+      stdout: "Münchhausensom: 3435\nDit is een Münchhausengetal!\n"
+  - testcases:
+    - stdin: '4621'
+      stdout: "Münchhausensom: 46917\n"
+  - testcases:
+    - stdin: '15780'
+      stdout: "Münchhausensom: 17603885\n"
+  - testcases:
+    - stdin: '26749'
+      stdout: "Münchhausensom: 388290948\n"
+  - testcases:
+    - stdin: '76731'
+      stdout: "Münchhausensom: 1693770\n"
+  - testcases:
+    - stdin: '77542'
+      stdout: "Münchhausensom: 1650471\n"
+  - testcases:
+    - stdin: '204456'
+      stdout: "Münchhausensom: 50297\n"
+  - testcases:
+    - stdin: '717849'
+      stdout: "Münchhausensom: 405845048\n"
+  - testcases:
+    - stdin: '438579088'
+      stdout: "Münchhausensom: 438579088\nDit is een Münchhausengetal!\n"

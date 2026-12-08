@@ -1,17 +1,22 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "output"
-  },
   "description": {
     "names": {
-      "nl": "Grenswaarden (oefening)"
+      "nl": "Münchhausengetal"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "while-lus",
+    "Voorwaardelijke herhaling",
+    "gehele deling",
+    "modulo"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "th5zYhcefY3_4JFbPv5WvWQErEaBvY5ss89GASiBrZviXbTs5nSuiP6Rwg9tf8Zm",
