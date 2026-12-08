@@ -1,0 +1,82 @@
+% Galtonbord in TikZ
+% Lichte modus:  pdflatex galtonbord.tex
+% Donkere modus: zet hieronder \donker op 1, of compileer met
+%                pdflatex -jobname=galtonbord-donker "\def\donker{1}\input{galtonbord}"
+\providecommand\donker{1}
+\PassOptionsToPackage{dvipsnames}{xcolor}  % dvipsnames-kleuren beschikbaar (vóór tikz/xcolor geladen wordt)
+
+\documentclass[tikz,border=5mm]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usetikzlibrary{backgrounds}
+
+% ---- kleuren ----
+\ifnum\donker=0
+\definecolor{achtergrond}{HTML}{1E1E1E}
+\colorlet{voorgrond}{white}
+\else
+\colorlet{achtergrond}{white}
+\colorlet{voorgrond}{black}
+\fi
+\colorlet{vakvulling}{voorgrond!10!achtergrond}  % lichte tint voor afwisselende vakjes
+\colorlet{knikker}{BurntOrange}                  % dvipsnames-oranje: goed zichtbaar op wit en donker
+
+
+\begin{document}
+	\begin{tikzpicture}[
+		color=voorgrond,
+		pin/.style={circle, fill=voorgrond, inner sep=0pt, minimum size=2.2mm},
+		spoor/.style={densely dashed, knikker, very thick}
+		]
+		% ---- parameters ----
+		\def\dy{0.8}      % verticale afstand tussen de rijen
+		\def\rijen{10}    % aantal rijen pinnen
+		\def\r{0.33}      % straal pin + straal knikker (contactafstand)
+		\pgfmathsetmacro\ytop{-(\rijen+0.5)*\dy}  % bovenkant van de vakjes
+		\pgfmathsetmacro\ybot{\ytop-2.5}          % bodem van de vakjes
+		
+		% ---- trechter ----
+		\draw[very thick, line cap=round] (-1.5,1.3) -- (-0.4,0.4) -- (-0.4,0.1);
+		\draw[very thick, line cap=round] ( 1.5,1.3) -- ( 0.4,0.4) -- ( 0.4,0.1);
+		
+		% ---- pinnen: rij i heeft i pinnen ----
+		\foreach \i in {1,...,\rijen}{
+			\pgfmathtruncatemacro\n{\i-1}
+			\foreach \k in {0,...,\n}
+			\node[pin] at ({\k-(\i-1)/2}, {-\i*\dy}) {};
+		}
+		
+		% ---- vakjes met nummers -5 ... 5 ----
+		\foreach \m in {-5,-3,...,5}                    % afwisselend ingekleurd
+			\fill[vakvulling, semitransparent] (\m-0.5,\ytop) rectangle (\m+0.5,\ybot);
+		\foreach \x in {-5.5,-4.5,...,5.5}
+			\draw[very thick] (\x,\ytop) -- (\x,\ybot);
+		\draw[very thick, line cap=round] (-5.5,\ybot) -- (5.5,\ybot);
+		\foreach \m in {0,...,10}
+			\node[font=\sffamily\large\bfseries] at (\m-5,\ybot-0.5)
+		{\ifnum\m<0 \textminus\the\numexpr-\m\relax\else\m\fi};
+		
+		% ---- baan van de knikker (R, L, R, R, L, R) ----
+		\coordinate (S)  at (0,   0.6);
+		\coordinate (P1) at (0,   {-1*\dy+\r});
+		\coordinate (P2) at (0.5, {-2*\dy+\r});
+		\coordinate (P3) at (0,   {-3*\dy+\r});
+		\coordinate (P4) at (0.5, {-4*\dy+\r});
+		\coordinate (P5) at (1,   {-5*\dy+\r});
+		\coordinate (P6) at (0.5, {-6*\dy+\r});
+		\coordinate (M)  at (0.88,{-6*\dy+\r-0.12});   % huidige positie knikker
+		
+		\draw[spoor] (S) -- (P1)
+		to[out=60, in=90]  (P2)   % rechts
+		to[out=120,in=90]  (P3)   % links
+		to[out=60, in=90]  (P4)   % rechts
+		to[out=60, in=90]  (P5)   % rechts
+		to[out=120,in=90]  (P6)   % links
+		to[out=60, in=110] (M);   % rechts (nog onderweg)
+		
+		% ---- de knikker ----
+		\fill[knikker] (M) circle (0.22);
+		\draw[voorgrond, thick] (M) circle (0.22);
+	\end{tikzpicture}
+\end{document}

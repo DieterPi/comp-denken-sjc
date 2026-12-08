@@ -1,0 +1,489 @@
+{
+  "tabs": [
+    {
+      "name": "Feedback",
+      "contexts": [
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(6712)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 6712 leidt tot het onderstaande (met als invoer 2)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 2
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(9144)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 9144 leidt tot het onderstaande (met als invoer 5)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 5
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(1081)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 1081 leidt tot het onderstaande (met als invoer 10)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 10
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 6"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(363)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 363 leidt tot het onderstaande (met als invoer 15)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 15
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(9761)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 9761 leidt tot het onderstaande (met als invoer 50)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 50
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 26"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(8524)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 8524 leidt tot het onderstaande (met als invoer 420)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 420
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 211"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(5005)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 5005 leidt tot het onderstaande (met als invoer 916)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 916
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 448"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(7306)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 7306 leidt tot het onderstaande (met als invoer 1712)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 1712
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 863"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(6521)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 6521 leidt tot het onderstaande (met als invoer 5978)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 5978
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 2928"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(1795)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 1795 leidt tot het onderstaande (met als invoer 8224)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 8224
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 4078"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(7304)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 7304 leidt tot het onderstaande (met als invoer 9764)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 9764
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 4840"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(280)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 280 leidt tot het onderstaande (met als invoer 34212)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 34212
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 17240"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(4269)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 4269 leidt tot het onderstaande (met als invoer 37225)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 37225
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 18580"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(4989)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 4989 leidt tot het onderstaande (met als invoer 49810)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 49810
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 24989"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(4018)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 4018 leidt tot het onderstaande (met als invoer 88909)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 88909
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 44571"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(3697)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 3697 leidt tot het onderstaande (met als invoer 193711)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 193711
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 96846"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(1020)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 1020 leidt tot het onderstaande (met als invoer 563751)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 563751
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 281884"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(4453)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 4453 leidt tot het onderstaande (met als invoer 585809)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 585809
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 292683"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(8979)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 8979 leidt tot het onderstaande (met als invoer 589357)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 589357
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 294373"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(1443)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 1443 leidt tot het onderstaande (met als invoer 729310)",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": 729310
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bal komt terecht in vak 365040"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
