@@ -14,12 +14,12 @@ Als men `6950` bladen papier wil afdrukken, verschijnt er:
 ```
 Aantal dozen: 2
 Aantal riemen: 3
-Aantal losse bladen: 450
+Aantal aparte bladen: 450
 ```
 
 Als men `1500` bladen papier wil afdrukken, verschijnt er:
 ```
 Aantal dozen: 0
 Aantal riemen: 3
-Aantal losse bladen: 0
+Aantal aparte bladen: 0
 ```
