@@ -1,82 +1,131 @@
-% Galtonbord in TikZ
-% Lichte modus:  pdflatex galtonbord.tex
+% Galtonbord in TikZ -- animatie (één pagina per beeldje)
+% Lichte modus:  pdflatex galtonbord-animatie.tex
 % Donkere modus: zet hieronder \donker op 1, of compileer met
-%                pdflatex -jobname=galtonbord-donker "\def\donker{1}\input{galtonbord}"
-\providecommand\donker{1}
-\PassOptionsToPackage{dvipsnames}{xcolor}  % dvipsnames-kleuren beschikbaar (vóór tikz/xcolor geladen wordt)
+%   pdflatex -jobname=galtonbord-animatie-donker "\def\donker{1}\input{galtonbord-animatie}"
+% Andere baan zonder het bestand aan te passen:
+%   pdflatex "\def\baan{0,0,1,0,1,0,0,1,0,0}\input{galtonbord-animatie}"
+% GIF maken met ImageMagick:
+%   magick -density 100 -delay 5 galtonbord-animatie.pdf -alpha remove -loop 0 galtonbord.gif
+\providecommand\donker{0}
+\providecommand\baan{1,0,1,1,0,1,0,0,1,1}  % 10 keuzes: 1 = rechts, 0 = links
+\PassOptionsToPackage{dvipsnames}{xcolor}
 
-\documentclass[tikz,border=5mm]{standalone}
+\documentclass[tikz,border=0mm]{standalone}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage{textcomp}
-\usetikzlibrary{backgrounds}
 
 % ---- kleuren ----
-\ifnum\donker=0
+\ifnum\donker=1
 \definecolor{achtergrond}{HTML}{1E1E1E}
 \colorlet{voorgrond}{white}
 \else
 \colorlet{achtergrond}{white}
 \colorlet{voorgrond}{black}
 \fi
-\colorlet{vakvulling}{voorgrond!10!achtergrond}  % lichte tint voor afwisselende vakjes
-\colorlet{knikker}{BurntOrange}                  % dvipsnames-oranje: goed zichtbaar op wit en donker
+\colorlet{vakvulling}{voorgrond!10!achtergrond}
+\colorlet{knikker}{BurntOrange}
+
+% ---- parameters ----
+\def\dy{0.8}           % verticale afstand tussen de rijen
+\def\rijen{10}         % aantal rijen pinnen
+\def\r{0.33}           % straal pin + straal knikker (contactafstand)
+\def\sprong{0.3}       % hoogte van het sprongetje na elke botsing
+\def\beelden{6}        % beeldjes per botsing (meer = trager en vloeiender)
+\def\slot{20}          % extra beeldjes stilstand op het einde
+\pgfmathsetmacro\ytop{-(\rijen+0.5)*\dy}  % bovenkant van de vakjes
+\pgfmathsetmacro\ybot{\ytop-2.5}          % bodem van de vakjes
+
+% ---- x-positie van de geraakte pin in elke rij (X1 ... X11) ----
+\expandafter\xdef\csname X1\endcsname{0}
+\foreach \c [count=\i] in \baan {
+	\pgfmathsetmacro\nx{\csname X\i\endcsname + \c - 0.5}
+	\pgfmathtruncatemacro\j{\i+1}
+	\expandafter\xdef\csname X\j\endcsname{\nx}
+}
+
+% ---- segment s van de baan: begin (xa,ya), einde (xb,yb), sprong, val? ----
+%  s = 0      : uit de trechter recht naar beneden tot op de eerste pin
+%  s = 1..10  : sprongetje van pin in rij s naar pin in rij s+1 (of naar het vakje)
+%  s = 11     : recht naar beneden tot op de bodem van het vakje
+\newcommand\segment[1]{%
+	\ifnum#1=0
+	\def\xa{0}\def\ya{0.6}%
+	\def\xb{0}\pgfmathsetmacro\yb{-\dy+\r}%
+	\def\hop{0}\def\val{1}%
+	\else\ifnum#1=11
+	\edef\xa{\csname X11\endcsname}\pgfmathsetmacro\ya{-11*\dy+\r}%
+	\edef\xb{\xa}\pgfmathsetmacro\yb{\ybot+0.25}%
+	\def\hop{0}\def\val{1}%
+	\else
+	\edef\xa{\csname X#1\endcsname}\pgfmathsetmacro\ya{-#1*\dy+\r}%
+	\pgfmathtruncatemacro\volgende{#1+1}%
+	\edef\xb{\csname X\volgende\endcsname}\pgfmathsetmacro\yb{-\volgende*\dy+\r}%
+	\let\hop\sprong\def\val{0}%
+	\fi\fi
+}
+% stuk spoor van segment #1, van t = 0 tot t = #2
+\newcommand\spoorstuk[2]{%
+	\segment{#1}%
+	\draw[spoor] plot[domain=0:#2, samples=20, variable=\t]
+	({\xa+(\xb-\xa)*\t}, {\ya+(\yb-\ya)*\t+4*\hop*\t*(1-\t)});
+}
 
 
-\begin{document}
+% ---- één beeldje: segment #1, fractie #2 (0 ... 1) ----
+\newcommand\beeldje[2]{%
 	\begin{tikzpicture}[
 		color=voorgrond,
 		pin/.style={circle, fill=voorgrond, inner sep=0pt, minimum size=2.2mm},
 		spoor/.style={densely dashed, knikker, very thick}
 		]
-		% ---- parameters ----
-		\def\dy{0.8}      % verticale afstand tussen de rijen
-		\def\rijen{10}    % aantal rijen pinnen
-		\def\r{0.33}      % straal pin + straal knikker (contactafstand)
-		\pgfmathsetmacro\ytop{-(\rijen+0.5)*\dy}  % bovenkant van de vakjes
-		\pgfmathsetmacro\ybot{\ytop-2.5}          % bodem van de vakjes
+		% vaste afmetingen + achtergrond (nodig voor een stabiele GIF)
+		\clip(-6,1.6) rectangle (6,\ybot-1.1);
 		
-		% ---- trechter ----
+		% trechter
 		\draw[very thick, line cap=round] (-1.5,1.3) -- (-0.4,0.4) -- (-0.4,0.1);
 		\draw[very thick, line cap=round] ( 1.5,1.3) -- ( 0.4,0.4) -- ( 0.4,0.1);
 		
-		% ---- pinnen: rij i heeft i pinnen ----
+		% pinnen: rij i heeft i pinnen
 		\foreach \i in {1,...,\rijen}{
 			\pgfmathtruncatemacro\n{\i-1}
 			\foreach \k in {0,...,\n}
 			\node[pin] at ({\k-(\i-1)/2}, {-\i*\dy}) {};
 		}
 		
-		% ---- vakjes met nummers -5 ... 5 ----
-		\foreach \m in {-5,-3,...,5}                    % afwisselend ingekleurd
-			\fill[vakvulling, semitransparent] (\m-0.5,\ytop) rectangle (\m+0.5,\ybot);
+		% vakjes met nummers 0 ... 10 (= aantal keer naar rechts)
+		\foreach \m in {-5,-3,...,5}
+		\fill[vakvulling, semitransparent] (\m-0.5,\ytop) rectangle (\m+0.5,\ybot);
 		\foreach \x in {-5.5,-4.5,...,5.5}
-			\draw[very thick] (\x,\ytop) -- (\x,\ybot);
+		\draw[very thick] (\x,\ytop) -- (\x,\ybot);
 		\draw[very thick, line cap=round] (-5.5,\ybot) -- (5.5,\ybot);
 		\foreach \m in {0,...,10}
-			\node[font=\sffamily\large\bfseries] at (\m-5,\ybot-0.5)
-		{\ifnum\m<0 \textminus\the\numexpr-\m\relax\else\m\fi};
+		\node[font=\sffamily\large\bfseries] at (\m-5,\ybot-0.5) {\m};
 		
-		% ---- baan van de knikker (R, L, R, R, L, R) ----
-		\coordinate (S)  at (0,   0.6);
-		\coordinate (P1) at (0,   {-1*\dy+\r});
-		\coordinate (P2) at (0.5, {-2*\dy+\r});
-		\coordinate (P3) at (0,   {-3*\dy+\r});
-		\coordinate (P4) at (0.5, {-4*\dy+\r});
-		\coordinate (P5) at (1,   {-5*\dy+\r});
-		\coordinate (P6) at (0.5, {-6*\dy+\r});
-		\coordinate (M)  at (0.88,{-6*\dy+\r-0.12});   % huidige positie knikker
+		% spoor: afgewerkte segmenten + huidig stuk
+		\ifnum#1>0
+		\pgfmathtruncatemacro\vorige{#1-1}
+		\foreach \k in {0,...,\vorige} { \spoorstuk{\k}{1} }
+		\fi
+		\segment{#1}%
+		\ifnum\val=1 \pgfmathsetmacro\u{(#2)^2}\else\pgfmathsetmacro\u{#2}\fi % versnellen bij vrije val
+		\pgfmathparse{\u>0}\ifnum\pgfmathresult=1 \spoorstuk{#1}{\u}\segment{#1}\fi
 		
-		\draw[spoor] (S) -- (P1)
-		to[out=60, in=90]  (P2)   % rechts
-		to[out=120,in=90]  (P3)   % links
-		to[out=60, in=90]  (P4)   % rechts
-		to[out=60, in=90]  (P5)   % rechts
-		to[out=120,in=90]  (P6)   % links
-		to[out=60, in=110] (M);   % rechts (nog onderweg)
-		
-		% ---- de knikker ----
-		\fill[knikker] (M) circle (0.22);
-		\draw[voorgrond, thick] (M) circle (0.22);
-	\end{tikzpicture}
+		% de knikker
+		\pgfmathsetmacro\kx{\xa+(\xb-\xa)*\u}
+		\pgfmathsetmacro\ky{\ya+(\yb-\ya)*\u+4*\hop*\u*(1-\u)}
+		\fill[knikker] (\kx,\ky) circle (0.22);
+		\draw[voorgrond, thick] (\kx,\ky) circle (0.22);
+	\end{tikzpicture}%
+}
+
+\begin{document}
+	\pgfmathtruncatemacro\laatste{\beelden-1}
+	\foreach \s in {0,...,11}{
+		\foreach \f in {0,...,\laatste}{
+			\pgfmathsetmacro\fr{\f/\beelden}
+			\beeldje{\s}{\fr}
+		}
+	}
+	% eindbeeld: knikker ligt in het vakje
+	\foreach \f in {1,...,\slot}{ \beeldje{11}{1} }
 \end{document}

@@ -4,9 +4,9 @@ Het bord bestaat uit rijen pinnen op gelijke afstand. De bovenste rij bestaat ui
 
 Bovenaan bevindt zich een trechter met bollen erin. Elke bol die naar beneden valt botst eerst op de eerste pin, en beweegt hetzij naar links, hetzij naar rechts. Hierna botst het op een van de twee pinnen van de tweede rij, en beweegt weer hetzij naar links, hetzij naar rechts. Hierna botst het op een van de drie pinnen van de derde rij enz...
 
-![Een bord van Galton met 10 rijen obstakels.](media/image.png "Een bord van Galton met 10 rijen obstakels."){:data-caption="Een bord van Galton met 10 rijen obstakels." height="350px" .light-only }
+![Een bord van Galton met 10 rijen obstakels.](media/image.png "Een bord van Galton met 10 rijen obstakels."){:data-caption="Een bord van Galton met 10 rijen obstakels." height="400px" .light-only }
 
-![Een bord van Galton met 10 rijen obstakels.](media/image_dark.png "Een bord van Galton met 10 rijen obstakels."){:data-caption="Een bord van Galton met 10 rijen obstakels." height="350px" .dark-only }
+![Een bord van Galton met 10 rijen obstakels.](media/image_dark.png "Een bord van Galton met 10 rijen obstakels."){:data-caption="Een bord van Galton met 10 rijen obstakels." height="400px" .dark-only }
 
 ## Opgave
 
