@@ -477,7 +477,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 365040"
+                  "data": "De bal komt terecht in vak 365040\n"
                 }
               }
             }
