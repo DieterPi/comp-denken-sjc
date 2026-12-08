@@ -1,0 +1,100 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: "80\n60\n40\n3"
+      stdout: "Aantal bij punt A: 74\nAantal bij punt B: 66\nAantal bij punt C: 40\n"
+  - testcases:
+    - stdin: "80\n60\n40\n100"
+      stdout: "Aantal bij punt A: 73\nAantal bij punt B: 67\nAantal bij punt C: 40\n"
+  - testcases:
+    - stdin: "110\n455\n235\n5"
+      stdout: "Aantal bij punt A: 259\nAantal bij punt B: 346\nAantal bij punt C:
+        195\n"
+  - testcases:
+    - stdin: "435\n375\n235\n621"
+      stdout: "Aantal bij punt A: 498\nAantal bij punt B: 498\nAantal bij punt C:
+        49\n"
+  - testcases:
+    - stdin: "95\n260\n85\n6"
+      stdout: "Aantal bij punt A: 168\nAantal bij punt B: 199\nAantal bij punt C:
+        73\n"
+  - testcases:
+    - stdin: "65\n365\n60\n38"
+      stdout: "Aantal bij punt A: 218\nAantal bij punt B: 224\nAantal bij punt C:
+        48\n"
+  - testcases:
+    - stdin: "355\n395\n60\n38"
+      stdout: "Aantal bij punt A: 379\nAantal bij punt B: 383\nAantal bij punt C:
+        48\n"
+  - testcases:
+    - stdin: "400\n130\n130\n6"
+      stdout: "Aantal bij punt A: 302\nAantal bij punt B: 252\nAantal bij punt C:
+        106\n"
+  - testcases:
+    - stdin: "70\n320\n135\n950"
+      stdout: "Aantal bij punt A: 238\nAantal bij punt B: 238\nAantal bij punt C:
+        49\n"
+  - testcases:
+    - stdin: "455\n245\n170\n1"
+      stdout: "Aantal bij punt A: 433\nAantal bij punt B: 273\nAantal bij punt C:
+        164\n"
+  - testcases:
+    - stdin: "130\n205\n115\n513"
+      stdout: "Aantal bij punt A: 201\nAantal bij punt B: 200\nAantal bij punt C:
+        49\n"
+  - testcases:
+    - stdin: "360\n160\n215\n566"
+      stdout: "Aantal bij punt A: 343\nAantal bij punt B: 343\nAantal bij punt C:
+        49\n"
+  - testcases:
+    - stdin: "85\n285\n240\n3"
+      stdout: "Aantal bij punt A: 153\nAantal bij punt B: 241\nAantal bij punt C:
+        216\n"
+  - testcases:
+    - stdin: "115\n330\n95\n40"
+      stdout: "Aantal bij punt A: 246\nAantal bij punt B: 245\nAantal bij punt C:
+        49\n"
+  - testcases:
+    - stdin: "500\n180\n215\n94"
+      stdout: "Aantal bij punt A: 423\nAantal bij punt B: 423\nAantal bij punt C:
+        49\n"
+  - testcases:
+    - stdin: "185\n90\n175\n10"
+      stdout: "Aantal bij punt A: 166\nAantal bij punt B: 159\nAantal bij punt C:
+        125\n"
+  - testcases:
+    - stdin: "345\n490\n60\n420"
+      stdout: "Aantal bij punt A: 423\nAantal bij punt B: 424\nAantal bij punt C:
+        48\n"
+  - testcases:
+    - stdin: "455\n305\n180\n57"
+      stdout: "Aantal bij punt A: 446\nAantal bij punt B: 446\nAantal bij punt C:
+        48\n"
+  - testcases:
+    - stdin: "445\n495\n130\n407"
+      stdout: "Aantal bij punt A: 511\nAantal bij punt B: 511\nAantal bij punt C:
+        48\n"
+  - testcases:
+    - stdin: "175\n250\n185\n9"
+      stdout: "Aantal bij punt A: 233\nAantal bij punt B: 240\nAantal bij punt C:
+        137\n"
+  - testcases:
+    - stdin: "255\n115\n110\n594"
+      stdout: "Aantal bij punt A: 216\nAantal bij punt B: 216\nAantal bij punt C:
+        48\n"
+  - testcases:
+    - stdin: "500\n115\n160\n5"
+      stdout: "Aantal bij punt A: 368\nAantal bij punt B: 271\nAantal bij punt C:
+        136\n"
+  - testcases:
+    - stdin: "380\n445\n175\n4"
+      stdout: "Aantal bij punt A: 414\nAantal bij punt B: 435\nAantal bij punt C:
+        151\n"
+  - testcases:
+    - stdin: "225\n190\n50\n737"
+      stdout: "Aantal bij punt A: 209\nAantal bij punt B: 208\nAantal bij punt C:
+        48\n"
+  - testcases:
+    - stdin: "500\n360\n155\n995"
+      stdout: "Aantal bij punt A: 483\nAantal bij punt B: 483\nAantal bij punt C:
+        49\n"

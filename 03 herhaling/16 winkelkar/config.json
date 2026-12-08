@@ -1,17 +1,21 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "output"
-  },
   "description": {
     "names": {
-      "nl": "Tempo"
+      "nl": "Winkelkarren 🛒"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "for-lus",
+    "Begrensde herhaling",
+    "import math"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "PA2VDdBQ8akVdWIMAfp8JYegmJaZbaQIhxqJUwk8r_rmEnPPj3b7FYv4xigNeyIP",
