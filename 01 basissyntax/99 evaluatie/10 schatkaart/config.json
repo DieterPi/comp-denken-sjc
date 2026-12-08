@@ -1,17 +1,19 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "doctest"
-  },
   "description": {
     "names": {
-      "nl": "Harmonisch gemiddelde (oefening)"
+      "nl": "Schatkaart 🦜"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "import math"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "r572rei7YIv3FGcvEPjm85ZpQ6KH8bERE2m22VnSCFqrK99rn7HqanzexZw-vStn",

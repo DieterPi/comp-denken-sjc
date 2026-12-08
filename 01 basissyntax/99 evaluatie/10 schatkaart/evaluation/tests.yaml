@@ -1,0 +1,62 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '4'
+      stdout: "Na 4 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '5'
+      stdout: "Na 5 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '6'
+      stdout: "Na 6 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '7'
+      stdout: "Na 6 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '8'
+      stdout: "Na 6 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '11'
+      stdout: "Na 7 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '14'
+      stdout: "Na 8 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '17'
+      stdout: "Na 9 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '21'
+      stdout: "Na 9 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '31'
+      stdout: "Na 10 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '34'
+      stdout: "Na 11 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '44'
+      stdout: "Na 11 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '46'
+      stdout: "Na 12 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '67'
+      stdout: "Na 13 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '77'
+      stdout: "Na 13 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '79'
+      stdout: "Na 13 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '83'
+      stdout: "Na 13 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '94'
+      stdout: "Na 14 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '95'
+      stdout: "Na 14 goede vragen kan je zeker zeggen waar de schat ligt.\n"
+  - testcases:
+    - stdin: '99'
+      stdout: "Na 14 goede vragen kan je zeker zeggen waar de schat ligt.\n"
