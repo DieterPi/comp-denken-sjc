@@ -8,7 +8,7 @@ De naam komt van het fictieve Duitse personage Baron von Münchhausen, die zichz
 
 <div class="hidden-print">
     <div class="dodona-centered-group">
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/8mht9JpeMjo&t=1s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/8mht9JpeMjo?start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 </div>
 
