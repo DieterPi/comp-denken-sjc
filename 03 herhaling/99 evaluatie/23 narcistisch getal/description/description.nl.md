@@ -2,6 +2,7 @@ Een getal wordt **narcistisch** genoemd als het gelijk is aan de som van zijn ei
 
 Er geldt bijvoorbeeld dat 1 634 narcistisch is, omdat 1⁴ + 6⁴ + 3⁴ + 4⁴ = 1 + 1 296 + 81 + 256 = 1 634.
 
+![Narcissus verliefd op zijn spiegelbeeld (1820) door Odevaere (Brugge).](media/Narcissus.jpeg "Narcissus verliefd op zijn spiegelbeeld (1820) door Odevaere (Brugge)."){:data-caption="Narcissus verliefd op zijn spiegelbeeld (1820) door Odevaere (Brugge)." height="350px"}
 
 ## Opgave
 
