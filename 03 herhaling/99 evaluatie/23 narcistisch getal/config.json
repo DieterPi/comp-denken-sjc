@@ -1,17 +1,22 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "doctest"
-  },
   "description": {
     "names": {
-      "nl": "Palindroomgetal (oefening)"
+      "nl": "Grote narcistische getallen"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "while-lus",
+    "Voorwaardelijke herhaling",
+    "gehele deling",
+    "modulo"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "d3IpxXHfPUt3UXxcn_Jh37S74_SfFFvE9W3Y2IeJ8S2r4t7dXIrZe4pMiYm3U4ng",

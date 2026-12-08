@@ -1,0 +1,92 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '3'
+      stdout: "3 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '6'
+      stdout: "6 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '7'
+      stdout: "7 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '8'
+      stdout: "8 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '17'
+      stdout: "17 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '41'
+      stdout: "41 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '42'
+      stdout: "42 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '79'
+      stdout: "79 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '80'
+      stdout: "80 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '153'
+      stdout: "153 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '370'
+      stdout: "370 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '371'
+      stdout: "371 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '407'
+      stdout: "407 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '491'
+      stdout: "491 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '1634'
+      stdout: "1634 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '8208'
+      stdout: "8208 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '9865'
+      stdout: "9865 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '54748'
+      stdout: "54748 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '76731'
+      stdout: "76731 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '92980'
+      stdout: "92980 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '93084'
+      stdout: "93084 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '204456'
+      stdout: "204456 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '335894'
+      stdout: "335894 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '548834'
+      stdout: "548834 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '717849'
+      stdout: "717849 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '1741725'
+      stdout: "1741725 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '4210818'
+      stdout: "4210818 is een narcistisch getal.\n"
+  - testcases:
+    - stdin: '5610479'
+      stdout: "5610479 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '6872756'
+      stdout: "6872756 is geen narcistisch getal.\n"
+  - testcases:
+    - stdin: '9645485'
+      stdout: "9645485 is geen narcistisch getal.\n"
