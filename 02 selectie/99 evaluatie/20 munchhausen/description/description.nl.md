@@ -6,7 +6,7 @@ Men gebruikt hierbij de afspraak dat 0⁰ = 0. Bij het getal 2 105 berekent me
 
 De naam komt van het fictieve Duitse personage Baron von Münchhausen, die zichzelf uit een moeras kon bevrijden door zichzelf aan zijn haar omhoog te trekken.
 
-![Baron von Münchhausen trekt zichzelf uit een moeras, door Oskar Herrfurth (2009).](media/moeras.jpg "Baron von Münchhausen trekt zichzelf uit een moeras, door Oskar Herrfurth (2009)."){:data-caption="Baron von Münchhausen trekt zichzelf uit een moeras, door Oskar Herrfurth (2009)." height="200px"}
+![Baron von Münchhausen trekt zichzelf uit een moeras, door Oskar Herrfurth (2009).](media/moeras.jpg "Baron von Münchhausen trekt zichzelf uit een moeras, door Oskar Herrfurth (2009)."){:data-caption="Baron von Münchhausen trekt zichzelf uit een moeras, door Oskar Herrfurth (2009)." height="400px"}
 
 ## Opgave
 Schrijf een programma dat een getal van exact vier cijfers aan de gebruiker vraagt en vervolgens de Münchhausensom berekent. 
