@@ -1,0 +1,92 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '7'
+      stdout: "7 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '8'
+      stdout: "8 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '41'
+      stdout: "41 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '54'
+      stdout: "54 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '80'
+      stdout: "80 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '117'
+      stdout: "117 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '144'
+      stdout: "144 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '171'
+      stdout: "171 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '198'
+      stdout: "198 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '777'
+      stdout: "777 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '846'
+      stdout: "846 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '1234'
+      stdout: "1234 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '1674'
+      stdout: "1674 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '3996'
+      stdout: "3996 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '4028'
+      stdout: "4028 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '4770'
+      stdout: "4770 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '15792'
+      stdout: "15792 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '39160'
+      stdout: "39160 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '92988'
+      stdout: "92988 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '142920'
+      stdout: "142920 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '161997'
+      stdout: "161997 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '204456'
+      stdout: "204456 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '325704'
+      stdout: "325704 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '335900'
+      stdout: "335900 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '523820'
+      stdout: "523820 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '4477032'
+      stdout: "4477032 is een harshadgetal.\n"
+  - testcases:
+    - stdin: '5237013'
+      stdout: "5237013 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '6625426'
+      stdout: "6625426 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '7763142'
+      stdout: "7763142 is geen harshadgetal.\n"
+  - testcases:
+    - stdin: '7775028'
+      stdout: "7775028 is een harshadgetal.\n"
