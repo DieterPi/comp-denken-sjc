@@ -1,0 +1,77 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '495'
+      stdout: "Aantal dozen: 0\nAantal riemen: 0\nAantal aparte vellen: 495\n"
+  - testcases:
+    - stdin: '980'
+      stdout: "Aantal dozen: 0\nAantal riemen: 1\nAantal aparte vellen: 480\n"
+  - testcases:
+    - stdin: '1120'
+      stdout: "Aantal dozen: 0\nAantal riemen: 2\nAantal aparte vellen: 120\n"
+  - testcases:
+    - stdin: '1400'
+      stdout: "Aantal dozen: 0\nAantal riemen: 2\nAantal aparte vellen: 400\n"
+  - testcases:
+    - stdin: '1500'
+      stdout: "Aantal dozen: 0\nAantal riemen: 3\nAantal aparte vellen: 0\n"
+  - testcases:
+    - stdin: '1610'
+      stdout: "Aantal dozen: 0\nAantal riemen: 3\nAantal aparte vellen: 110\n"
+  - testcases:
+    - stdin: '1820'
+      stdout: "Aantal dozen: 0\nAantal riemen: 3\nAantal aparte vellen: 320\n"
+  - testcases:
+    - stdin: '2100'
+      stdout: "Aantal dozen: 0\nAantal riemen: 4\nAantal aparte vellen: 100\n"
+  - testcases:
+    - stdin: '2500'
+      stdout: "Aantal dozen: 1\nAantal riemen: 0\nAantal aparte vellen: 0\n"
+  - testcases:
+    - stdin: '2730'
+      stdout: "Aantal dozen: 1\nAantal riemen: 0\nAantal aparte vellen: 230\n"
+  - testcases:
+    - stdin: '2800'
+      stdout: "Aantal dozen: 1\nAantal riemen: 0\nAantal aparte vellen: 300\n"
+  - testcases:
+    - stdin: '3010'
+      stdout: "Aantal dozen: 1\nAantal riemen: 1\nAantal aparte vellen: 10\n"
+  - testcases:
+    - stdin: '3710'
+      stdout: "Aantal dozen: 1\nAantal riemen: 2\nAantal aparte vellen: 210\n"
+  - testcases:
+    - stdin: '3850'
+      stdout: "Aantal dozen: 1\nAantal riemen: 2\nAantal aparte vellen: 350\n"
+  - testcases:
+    - stdin: '4060'
+      stdout: "Aantal dozen: 1\nAantal riemen: 3\nAantal aparte vellen: 60\n"
+  - testcases:
+    - stdin: '4830'
+      stdout: "Aantal dozen: 1\nAantal riemen: 4\nAantal aparte vellen: 330\n"
+  - testcases:
+    - stdin: '5040'
+      stdout: "Aantal dozen: 2\nAantal riemen: 0\nAantal aparte vellen: 40\n"
+  - testcases:
+    - stdin: '5180'
+      stdout: "Aantal dozen: 2\nAantal riemen: 0\nAantal aparte vellen: 180\n"
+  - testcases:
+    - stdin: '5320'
+      stdout: "Aantal dozen: 2\nAantal riemen: 0\nAantal aparte vellen: 320\n"
+  - testcases:
+    - stdin: '5600'
+      stdout: "Aantal dozen: 2\nAantal riemen: 1\nAantal aparte vellen: 100\n"
+  - testcases:
+    - stdin: '5670'
+      stdout: "Aantal dozen: 2\nAantal riemen: 1\nAantal aparte vellen: 170\n"
+  - testcases:
+    - stdin: '6020'
+      stdout: "Aantal dozen: 2\nAantal riemen: 2\nAantal aparte vellen: 20\n"
+  - testcases:
+    - stdin: '6160'
+      stdout: "Aantal dozen: 2\nAantal riemen: 2\nAantal aparte vellen: 160\n"
+  - testcases:
+    - stdin: '6440'
+      stdout: "Aantal dozen: 2\nAantal riemen: 2\nAantal aparte vellen: 440\n"
+  - testcases:
+    - stdin: '6950'
+      stdout: "Aantal dozen: 2\nAantal riemen: 3\nAantal aparte vellen: 450\n"

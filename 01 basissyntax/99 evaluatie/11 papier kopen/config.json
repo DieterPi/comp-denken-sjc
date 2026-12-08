@@ -1,17 +1,20 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "doctest"
-  },
   "description": {
     "names": {
-      "nl": "Energielabel"
+      "nl": "Papier kopen"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "modulo", 
+    "gehele deling"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "R2iPeJBMrqXmP4X25WuEKgb2Quqk_2abHAMRJRYrcNvrmYys_VZEcF3tZaR6Nw5w",
