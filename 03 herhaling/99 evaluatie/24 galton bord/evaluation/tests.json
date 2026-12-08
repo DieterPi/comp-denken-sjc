@@ -21,7 +21,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 2"
+                  "data": "De bal komt terecht in vak 2\n"
                 }
               }
             }
@@ -45,7 +45,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 2"
+                  "data": "De bal komt terecht in vak 2\n"
                 }
               }
             }
@@ -69,7 +69,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 6"
+                  "data": "De bal komt terecht in vak 6\n"
                 }
               }
             }
@@ -93,7 +93,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 3"
+                  "data": "De bal komt terecht in vak 3\n"
                 }
               }
             }
@@ -117,7 +117,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 26"
+                  "data": "De bal komt terecht in vak 26\n"
                 }
               }
             }
@@ -141,7 +141,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 211"
+                  "data": "De bal komt terecht in vak 211\n"
                 }
               }
             }
@@ -165,7 +165,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 448"
+                  "data": "De bal komt terecht in vak 448\n"
                 }
               }
             }
@@ -189,7 +189,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 863"
+                  "data": "De bal komt terecht in vak 863\n"
                 }
               }
             }
@@ -213,7 +213,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 2928"
+                  "data": "De bal komt terecht in vak 2928\n"
                 }
               }
             }
@@ -237,7 +237,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 4078"
+                  "data": "De bal komt terecht in vak 4078\n"
                 }
               }
             }
@@ -261,7 +261,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 4840"
+                  "data": "De bal komt terecht in vak 4840\n"
                 }
               }
             }
@@ -285,7 +285,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 17240"
+                  "data": "De bal komt terecht in vak 17240\n"
                 }
               }
             }
@@ -309,7 +309,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 18580"
+                  "data": "De bal komt terecht in vak 18580\n"
                 }
               }
             }
@@ -333,7 +333,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 24989"
+                  "data": "De bal komt terecht in vak 24989\n"
                 }
               }
             }
@@ -357,7 +357,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 44571"
+                  "data": "De bal komt terecht in vak 44571\n"
                 }
               }
             }
@@ -381,7 +381,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 96846"
+                  "data": "De bal komt terecht in vak 96846\n"
                 }
               }
             }
@@ -405,7 +405,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 281884"
+                  "data": "De bal komt terecht in vak 281884\n"
                 }
               }
             }
@@ -429,7 +429,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 292683"
+                  "data": "De bal komt terecht in vak 292683\n"
                 }
               }
             }
@@ -453,7 +453,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bal komt terecht in vak 294373"
+                  "data": "De bal komt terecht in vak 294373\n"
                 }
               }
             }

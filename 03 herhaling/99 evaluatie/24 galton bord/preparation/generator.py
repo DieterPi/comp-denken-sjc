@@ -66,7 +66,7 @@ for test in cases:
     plaats = pos // 2 + (n // 2)
 
     inputtxt = n
-    outputtxt = f"De bal komt terecht in vak {plaats}"
+    outputtxt = f"De bal komt terecht in vak {plaats}\n"
     
     
     # generate test expression
