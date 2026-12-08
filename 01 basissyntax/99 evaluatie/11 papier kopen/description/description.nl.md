@@ -5,19 +5,21 @@ Printpapier wordt verkocht in grotere hoeveelheden. Zo spreekt men over een riem
 Zo'n riem papier wordt meestal verkocht in een doos, waar vijf van deze riemen inzitten. Als je een groot documen wil afdrukken, hoeveel van deze dozen, riemen en aparte vellen papier zijn er dan nodig?
 
 ## Opgave
-Schrijf een programma dat aan de gebruiker het aantal vellen papier vraagt. Bereken vervolgens hoeveel dozen, hoeveel *riemen* en hoeveel aparte bladen er nodig zijn.
+Schrijf een programma dat aan de gebruiker het aantal vellen papier vraagt. 
+
+Bereken vervolgens hoeveel **dozen**, hoeveel **riemen** en hoeveel **aparte vellen** er nodig zijn.
 
 #### Voorbeelden
-Als men `6950` pagina's wenst af te drukken verschijnt er:
+Als men `6950` vellen papier wenst af te gebruiken verschijnt er:
 ```
-aantal dozen: 
-aantal riemen:
-aantal aparte vellen:
+Aantal dozen: 2
+Aantal riemen: 3
+Aantal aparte vellen: 450
 ```
 
-Als men `499` pagina's wenst af te drukken verschijnt er:
+Als men `1500` vellen papier wenst af te gebruiken verschijnt er:
 ```
-aantal dozen: 
-aantal riemen:
-aantal aparte vellen:
+Aantal dozen: 0
+Aantal riemen: 3
+Aantal aparte vellen: 0
 ```
