@@ -7,86 +7,86 @@
     - stdin: "4.0\n0.8"
       stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 32.0 dollars.\n"
   - testcases:
-    - stdin: "13.8\n3.6"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 123.0 dollars.\n"
+    - stdin: "13.9\n3.63"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 123.95 dollars.\n"
   - testcases:
-    - stdin: "15.0\n3.9"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 133.5 dollars.\n"
+    - stdin: "14.98\n3.89"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 133.25 dollars.\n"
   - testcases:
-    - stdin: "3.5\n0.7"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 28.0 dollars.\n"
+    - stdin: "3.55\n0.7"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 28.2 dollars.\n"
   - testcases:
-    - stdin: "24.6\n4.8"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 194.4 dollars.\n"
+    - stdin: "24.64\n4.81"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 194.76 dollars.\n"
   - testcases:
-    - stdin: "35.1\n4.9"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 238.4 dollars.\n"
+    - stdin: "35.17\n4.91"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 238.88 dollars.\n"
   - testcases:
-    - stdin: "2.8\n1.2"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 32.0 dollars.\n"
+    - stdin: "2.81\n1.2"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 32.05 dollars.\n"
   - testcases:
-    - stdin: "14.6\n2.8"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 114.4 dollars.\n"
+    - stdin: "14.53\n2.79"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 113.92 dollars.\n"
   - testcases:
-    - stdin: "2.0\n0.3"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 14.0 dollars.\n"
+    - stdin: "1.87\n0.28"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 13.08 dollars.\n"
   - testcases:
-    - stdin: "19.7\n3.2"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 142.8 dollars.\n"
+    - stdin: "19.67\n3.2"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 142.68 dollars.\n"
   - testcases:
-    - stdin: "4.7\n3.6"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 77.5 dollars.\n"
+    - stdin: "4.68\n3.62"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 77.7 dollars.\n"
   - testcases:
-    - stdin: "26.5\n4.1"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 188.0 dollars.\n"
+    - stdin: "26.33\n4.07"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 186.72 dollars.\n"
   - testcases:
-    - stdin: "31.9\n4.4"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 215.6 dollars.\n"
+    - stdin: "31.89\n4.4"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 215.56 dollars.\n"
   - testcases:
-    - stdin: "1.6\n1.9"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 36.5 dollars.\n"
+    - stdin: "1.59\n1.92"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 36.75 dollars.\n"
   - testcases:
-    - stdin: "13.1\n2.3"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 98.4 dollars.\n"
+    - stdin: "12.9\n2.26"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 96.8 dollars.\n"
   - testcases:
-    - stdin: "25.1\n3.6"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 172.4 dollars.\n"
+    - stdin: "24.83\n3.56"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 170.52 dollars.\n"
   - testcases:
-    - stdin: "1.7\n0.4"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 14.5 dollars.\n"
+    - stdin: "1.82\n0.42"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 15.4 dollars.\n"
   - testcases:
-    - stdin: "7.9\n2.4"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 75.5 dollars.\n"
+    - stdin: "7.78\n2.37"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 74.45 dollars.\n"
   - testcases:
-    - stdin: "18.4\n3.2"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 137.6 dollars.\n"
+    - stdin: "18.5\n3.21"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 138.2 dollars.\n"
   - testcases:
-    - stdin: "22.1\n3.1"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 150.4 dollars.\n"
+    - stdin: "22.36\n3.14"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 152.24 dollars.\n"
   - testcases:
-    - stdin: "2.6\n1.6"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 37.0 dollars.\n"
+    - stdin: "2.57\n1.57"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 36.4 dollars.\n"
   - testcases:
-    - stdin: "4.7\n0.6"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 30.8 dollars.\n"
+    - stdin: "5.02\n0.64"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 32.88 dollars.\n"
   - testcases:
-    - stdin: "24.2\n3.3"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 162.8 dollars.\n"
+    - stdin: "24.16\n3.29"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 162.44 dollars.\n"
   - testcases:
-    - stdin: "14.8\n4.1"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 135.5 dollars.\n"
+    - stdin: "14.73\n4.09"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 135.0 dollars.\n"
   - testcases:
-    - stdin: "8.5\n1.3"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 60.0 dollars.\n"
+    - stdin: "8.45\n1.29"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 59.6 dollars.\n"
   - testcases:
-    - stdin: "8.9\n2.0"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 74.5 dollars.\n"
+    - stdin: "9.05\n2.04"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 75.85 dollars.\n"
   - testcases:
-    - stdin: "15.8\n4.4"
-      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 145.0 dollars.\n"
+    - stdin: "15.97\n4.44"
+      stdout: "Het goedkoopste model is OpenAI GPT-5.4.\nDit kost 146.45 dollars.\n"
   - testcases:
-    - stdin: "25.9\n3.6"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 175.6 dollars.\n"
+    - stdin: "25.71\n3.58"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 174.44 dollars.\n"
   - testcases:
-    - stdin: "21.4\n3.9"
-      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 163.6 dollars.\n"
+    - stdin: "21.13\n3.85"
+      stdout: "Het goedkoopste model is Claude Opus 5.6.\nDit kost 161.52 dollars.\n"

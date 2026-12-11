@@ -37,11 +37,11 @@ spec.loader.exec_module(module)
 ntests= 30
 cases = [(1,5.4),(4.0,0.8)]
 while len(cases) < ntests:
-    uitvoer = round(random.uniform(0.1,5),1)
+    uitvoer = round(random.uniform(0.1,5),2)
     if random.randint(0,1):
-        invoer = round(random.uniform(5,8) * uitvoer, 1)
+        invoer = round(random.uniform(5,8) * uitvoer, 2)
     else:
-        invoer = round(random.uniform(0.1,5) * uitvoer, 1)
+        invoer = round(random.uniform(0.1,5) * uitvoer, 2)
     
     case = (invoer,uitvoer)
     if case not in cases:

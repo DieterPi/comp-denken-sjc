@@ -15,7 +15,7 @@ Er zijn heel wat verschillende modellen, maar stel dat je de keuze hebt tussen:
 ## Opgave
 
 Vraag aan de gebruiker naar het aantal miljoen invoer- en vervolgens het aantal uitvoer-tokens.
-Bereken vervolgens de kostprijzen van beide modellen en geef vervolgens het goedkoopste model weer. Rond hierbij af op twee decimalen.
+Bereken vervolgens de kostprijzen van beide modellen en geef vervolgens het goedkoopste model weer. Rond hierbij af op **twee decimalen**.
 
 Als beide modellen even duur zijn, kies dan voor Claude Opus 5.6.
 
