@@ -16,8 +16,8 @@
     - stdin: "5\n1\n1\n3"
       stdout: "De rico van de rechte door deze punten is -0.5\nDeze rechte is dalend.\n"
   - testcases:
-    - stdin: "1\n3\n-3\n3"
-      stdout: "De rico van de rechte door deze punten is -0.0\nDeze rechte is horizontaal.\n"
+    - stdin: "-3\n3\n1\n3"
+      stdout: "De rico van de rechte door deze punten is 0.0\nDeze rechte is horizontaal.\n"
   - testcases:
     - stdin: "-11\n-14\n8\n-11"
       stdout: "De rico van de rechte door deze punten is 0.16\nDeze rechte is stijgend.\n"
@@ -76,8 +76,8 @@
     - stdin: "-4\n1\n4\n-1"
       stdout: "De rico van de rechte door deze punten is -0.25\nDeze rechte is dalend.\n"
   - testcases:
-    - stdin: "-6\n-20\n19\n11"
-      stdout: "De rico van de rechte door deze punten is 1.24\nDeze rechte is stijgend.\n"
+    - stdin: "-100\n0\n100\n0"
+      stdout: "De rico van de rechte door deze punten is 0.0\nDeze rechte is horizontaal.\n"
   - testcases:
     - stdin: "-8\n10\n-14\n2"
       stdout: "De rico van de rechte door deze punten is 1.33\nDeze rechte is stijgend.\n"
