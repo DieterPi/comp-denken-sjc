@@ -7,10 +7,9 @@ $$
 \mathsf{I = \int_a^b f(x) \text{d}x}
 $$
 
-In plaats van de <a href="https://nl.wikipedia.org/wiki/Hoofdstelling_van_de_integraalrekening" target="_blank">hoofdstelling van de integraalrekening</a> toe te passen, kan je numeriek te werk gaan. Men kiest binnen het interval [a, b] een groot aantal willekeurige waarden $$\mathsf{x_i}$$ en men benadert de integraal vervolgens via:
-
+In plaats van de <a href="https://nl.wikipedia.org/wiki/Hoofdstelling_van_de_integraalrekening" target="_blank">hoofdstelling van de integraalrekening</a> toe te passen, kan je numeriek te werk gaan. Men kiest binnen het interval [a, b] een groot aantal willekeurige waarden $$\mathsf{x_i}$$ en men benadert de integraal vervolgens via de volgende formule. In deze formule berekent men eigenlijk de gemiddelde oppervlakte van een deel rechthoeken.
 $$
-\mathsf{I \approx (b-a)\cdot \dfrac{1}{n}\sum_{i=1}^n f(x_i)}
+\mathsf{I \approx \dfrac{1}{n}\cdot \sum_{i=1}^n (b-a)\cdot f(x_i)}
 $$
 
 ![Een bepaalde integraal benaderen.](media/image.png "Een bepaalde integraal benaderen."){:data-caption="Een bepaalde integraal benaderen." .light-only height="300px"}
