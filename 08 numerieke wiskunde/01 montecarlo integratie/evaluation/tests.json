@@ -13,14 +13,20 @@
             {
               "description": "Uitvoeren met seed 3040 en invoer 0, 1 en 100 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    0,
-                    1,
-                    100
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 0
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1
+                  },
+                  {
+                    "type": "integer",
+                    "data": 100
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -41,14 +47,20 @@
             {
               "description": "Uitvoeren met seed 3040 en invoer 0, 1 en 10000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    0,
-                    1,
-                    10000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 0
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1
+                  },
+                  {
+                    "type": "integer",
+                    "data": 10000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -69,14 +81,20 @@
             {
               "description": "Uitvoeren met seed 3040 en invoer 0, 1 en 1000000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    0,
-                    1,
-                    1000000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 0
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1000000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -97,14 +115,20 @@
             {
               "description": "Uitvoeren met seed 5331 en invoer 1, 0 en 10000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    1,
-                    0,
-                    10000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 1
+                  },
+                  {
+                    "type": "integer",
+                    "data": 0
+                  },
+                  {
+                    "type": "integer",
+                    "data": 10000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -125,14 +149,20 @@
             {
               "description": "Uitvoeren met seed 1774 en invoer 0, 3 en 10000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    0,
-                    3,
-                    10000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 0
+                  },
+                  {
+                    "type": "integer",
+                    "data": 3
+                  },
+                  {
+                    "type": "integer",
+                    "data": 10000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -153,14 +183,20 @@
             {
               "description": "Uitvoeren met seed 7247 en invoer 8, 14 en 10000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    8,
-                    14,
-                    10000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 8
+                  },
+                  {
+                    "type": "integer",
+                    "data": 14
+                  },
+                  {
+                    "type": "integer",
+                    "data": 10000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -181,14 +217,20 @@
             {
               "description": "Uitvoeren met seed 6507 en invoer 8, 13 en 100000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    8,
-                    13,
-                    100000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 8
+                  },
+                  {
+                    "type": "integer",
+                    "data": 13
+                  },
+                  {
+                    "type": "integer",
+                    "data": 100000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -209,14 +251,20 @@
             {
               "description": "Uitvoeren met seed 8939 en invoer 13, 3 en 1000000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    13,
-                    3,
-                    1000000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 13
+                  },
+                  {
+                    "type": "integer",
+                    "data": 3
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1000000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -237,14 +285,20 @@
             {
               "description": "Uitvoeren met seed 4446 en invoer 10, 9 en 100 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    10,
-                    9,
-                    100
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 10
+                  },
+                  {
+                    "type": "integer",
+                    "data": 9
+                  },
+                  {
+                    "type": "integer",
+                    "data": 100
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -265,14 +319,20 @@
             {
               "description": "Uitvoeren met seed 5147 en invoer 10, 13 en 1000000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    10,
-                    13,
-                    1000000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 10
+                  },
+                  {
+                    "type": "integer",
+                    "data": 13
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1000000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -293,14 +353,20 @@
             {
               "description": "Uitvoeren met seed 1465 en invoer 9, 4 en 100000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    9,
-                    4,
-                    100000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 9
+                  },
+                  {
+                    "type": "integer",
+                    "data": 4
+                  },
+                  {
+                    "type": "integer",
+                    "data": 100000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -321,14 +387,20 @@
             {
               "description": "Uitvoeren met seed 252 en invoer 11, 1 en 100000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    11,
-                    1,
-                    100000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 11
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1
+                  },
+                  {
+                    "type": "integer",
+                    "data": 100000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -349,14 +421,20 @@
             {
               "description": "Uitvoeren met seed 363 en invoer 9, 13 en 10000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    9,
-                    13,
-                    10000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 9
+                  },
+                  {
+                    "type": "integer",
+                    "data": 13
+                  },
+                  {
+                    "type": "integer",
+                    "data": 10000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -377,14 +455,20 @@
             {
               "description": "Uitvoeren met seed 6521 en invoer 12, 1 en 100000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    12,
-                    1,
-                    100000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 12
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1
+                  },
+                  {
+                    "type": "integer",
+                    "data": 100000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -405,14 +489,20 @@
             {
               "description": "Uitvoeren met seed 4269 en invoer 7, 4 en 1000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    7,
-                    4,
-                    1000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 7
+                  },
+                  {
+                    "type": "integer",
+                    "data": 4
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -433,14 +523,20 @@
             {
               "description": "Uitvoeren met seed 4453 en invoer 8, 9 en 10000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    8,
-                    9,
-                    10000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 8
+                  },
+                  {
+                    "type": "integer",
+                    "data": 9
+                  },
+                  {
+                    "type": "integer",
+                    "data": 10000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -461,14 +557,20 @@
             {
               "description": "Uitvoeren met seed 4045 en invoer 11, 10 en 1000000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    11,
-                    10,
-                    1000000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 11
+                  },
+                  {
+                    "type": "integer",
+                    "data": 10
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1000000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -489,14 +591,20 @@
             {
               "description": "Uitvoeren met seed 5902 en invoer 1, 15 en 10000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    1,
-                    15,
-                    10000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 1
+                  },
+                  {
+                    "type": "integer",
+                    "data": 15
+                  },
+                  {
+                    "type": "integer",
+                    "data": 10000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -517,14 +625,20 @@
             {
               "description": "Uitvoeren met seed 8397 en invoer 6, 15 en 1000000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    6,
-                    15,
-                    1000000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 6
+                  },
+                  {
+                    "type": "integer",
+                    "data": 15
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1000000
+                  }
+                ]
               },
               "output": {
                 "stdout": {
@@ -545,14 +659,20 @@
             {
               "description": "Uitvoeren met seed 3416 en invoer 10, 12 en 1000 leidt tot:",
               "input": {
-                "stdin": {
-                  "type": "text",
-                  "data": [
-                    10,
-                    12,
-                    1000
-                  ]
-                }
+                "stdin": [
+                  {
+                    "type": "integer",
+                    "data": 10
+                  },
+                  {
+                    "type": "integer",
+                    "data": 12
+                  },
+                  {
+                    "type": "integer",
+                    "data": 1000
+                  }
+                ]
               },
               "output": {
                 "stdout": {

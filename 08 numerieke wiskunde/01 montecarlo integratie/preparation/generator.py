@@ -79,8 +79,12 @@ for test in cases:
     outputtxt = f"De bepaalde integraal van f van {a} tot {b} bedraagt {round(integraal, 6)}"
     
     # setup for return expressions
-    testcase["input"]["stdin"] = {"type": "text", 
-                                  "data": [a,b,n] }
+    testcase["input"]["stdin"] = [{"type": "integer", 
+                                  "data": a },
+                                  {"type": "integer", 
+                                  "data": b },
+                                  {"type": "integer", 
+                                  "data": n }]
     testcase["output"]["stdout"] = {"type": "text", 
                                     "data": outputtxt }
     
