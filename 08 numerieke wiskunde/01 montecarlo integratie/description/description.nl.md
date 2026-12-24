@@ -1,10 +1,10 @@
 Binnen de statistiek en numerieke wiskunde gebruikt men vaak Monte-Carlo technieken. Dit is een techniek waarbij men complexe berekening vermijdt door een groot aantal keren een proces uit te voeren.
 
 Zo bestaat er een **Monte-Carlo integratietechniek**, waarmee je bepaalde integralen kan berekenen. Beschouw bijvoorbeeld de functie 
-$$\mathsf{f}$$ en de bepaalde integraal:
+f en de bepaalde integraal:
 
 $$
-\mathsf{f: x \mapsto \dfrac{x}{\sqrt{1+2x}} \qquad\mathsf{\text{en}} \qquad\mathsf{I = \int_a^b f(x) \text{d}x}
+f: x \mapsto \dfrac{x}{\sqrt{1+2x} \qquad\mathsf{\text{en}} \qquad\mathsf{I = \int_a^b f(x) \text{d}x}
 $$
 
 In plaats van de <a href="https://nl.wikipedia.org/wiki/Hoofdstelling_van_de_integraalrekening" target="_blank">hoofdstelling van de integraalrekening</a> toe te passen, kan je numeriek te werk gaan. Men kiest binnen het interval [a, b] een groot aantal willekeurige waarden $$\mathsf{x_i}$$ en men benadert de integraal vervolgens via:
