@@ -1,0 +1,569 @@
+{
+  "tabs": [
+    {
+      "name": "Feedback",
+      "contexts": [
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(3040)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 3040 en invoer 0, 1 en 100 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    0,
+                    1,
+                    100
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 0 tot 1 bedraagt 0.300558"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(3040)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 3040 en invoer 0, 1 en 10000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    0,
+                    1,
+                    10000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 0 tot 1 bedraagt 0.335581"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(3040)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 3040 en invoer 0, 1 en 1000000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    0,
+                    1,
+                    1000000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 0 tot 1 bedraagt 0.332994"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(5331)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 5331 en invoer 1, 0 en 10000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    1,
+                    0,
+                    10000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 1 tot 0 bedraagt -0.332571"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(1774)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 1774 en invoer 0, 3 en 10000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    0,
+                    3,
+                    10000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 0 tot 3 bedraagt 2.096189"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(7247)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 7247 en invoer 8, 14 en 10000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    8,
+                    14,
+                    10000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 8 tot 14 bedraagt 13.717445"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(6507)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 6507 en invoer 8, 13 en 100000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    8,
+                    13,
+                    100000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 8 tot 13 bedraagt 11.162032"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(8939)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 8939 en invoer 13, 3 en 1000000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    13,
+                    3,
+                    1000000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 13 tot 3 bedraagt -19.015906"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(4446)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 4446 en invoer 10, 9 en 100 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    10,
+                    9,
+                    100
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 10 tot 9 bedraagt -2.123442"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(5147)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 5147 en invoer 10, 13 en 1000000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    10,
+                    13,
+                    1000000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 10 tot 13 bedraagt 7.036619"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(1465)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 1465 en invoer 9, 4 en 100000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    9,
+                    4,
+                    100000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 9 tot 4 bedraagt -8.621028"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(252)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 252 en invoer 11, 1 en 100000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    11,
+                    1,
+                    100000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 11 tot 1 bedraagt -15.972325"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(363)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 363 en invoer 9, 13 en 10000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    9,
+                    13,
+                    10000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 9 tot 13 bedraagt 9.159255"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(6521)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 6521 en invoer 12, 1 en 100000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    12,
+                    1,
+                    100000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 12 tot 1 bedraagt -18.324672"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(4269)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 4269 en invoer 7, 4 en 1000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    7,
+                    4,
+                    1000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 7 tot 4 bedraagt -4.760257"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(4453)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 4453 en invoer 8, 9 en 10000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    8,
+                    9,
+                    10000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 8 tot 9 bedraagt 2.003621"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(4045)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 4045 en invoer 11, 10 en 1000000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    11,
+                    10,
+                    1000000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 11 tot 10 bedraagt -2.238363"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(5902)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 5902 en invoer 1, 15 en 10000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    1,
+                    15,
+                    10000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 1 tot 15 bedraagt 25.945878"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(8397)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 8397 en invoer 6, 15 en 1000000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    6,
+                    15,
+                    1000000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 6 tot 15 bedraagt 19.97385"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "before": {
+            "python": {
+              "data": "import random; random.seed(3416)"
+            }
+          },
+          "testcases": [
+            {
+              "description": "Uitvoeren met seed 3416 en invoer 10, 12 en 1000 leidt tot:",
+              "input": {
+                "stdin": {
+                  "type": "text",
+                  "data": [
+                    10,
+                    12,
+                    1000
+                  ]
+                }
+              },
+              "output": {
+                "stdout": {
+                  "type": "text",
+                  "data": "De bepaalde integraal van f van 10 tot 12 bedraagt 4.585377"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,17 +1,21 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "doctest"
-  },
   "description": {
     "names": {
-      "nl": "IndexError (oefening)"
+      "nl": "Monte-Carlo integratie"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "Monte-Carlo",
+    "Integratie",
+    "Import Random"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "I_uNk7qhMYAsP_A7vcC378I-J6BxPVJmJm_3wtJXaFrc-2Qg7YRuHfK_ps44YNKd",
