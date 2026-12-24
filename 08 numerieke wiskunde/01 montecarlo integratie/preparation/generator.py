@@ -76,7 +76,7 @@ for test in cases:
         som += y
 
     integraal = (b - a) / n * som
-    outputtxt = f"De bepaalde integraal van f van {a} tot {b} bedraagt {round(integraal, 6)}"
+    outputtxt = f"De bepaalde integraal van f van {a} tot {b} bedraagt {round(integraal, 6)}\n"
     
     # setup for return expressions
     testcase["input"]["stdin"] = {"type": "text", 
