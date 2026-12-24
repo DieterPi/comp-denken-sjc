@@ -8,6 +8,7 @@ $$
 $$
 
 In plaats van de <a href="https://nl.wikipedia.org/wiki/Hoofdstelling_van_de_integraalrekening" target="_blank">hoofdstelling van de integraalrekening</a> toe te passen, kan je numeriek te werk gaan. Men kiest binnen het interval [a, b] een groot aantal willekeurige waarden $$\mathsf{x_i}$$ en men benadert de integraal vervolgens via de volgende formule. In deze formule berekent men eigenlijk de gemiddelde oppervlakte van een deel rechthoeken.
+
 $$
 \mathsf{I \approx \dfrac{1}{n}\cdot \sum_{i=1}^n (b-a)\cdot f(x_i)}
 $$
