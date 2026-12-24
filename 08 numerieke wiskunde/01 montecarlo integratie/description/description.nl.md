@@ -1,12 +1,12 @@
-Binnen de informaticawetenschappen gebruikt men vaak Monte-Carlo technieken. Dit is een techniek waarbij men complexe berekening vermijdt door een groot aantal keren een proces uit te voeren.
+Binnen de statistiek en numerieke wiskunde gebruikt men vaak Monte-Carlo technieken. Dit is een techniek waarbij men complexe berekening vermijdt door een groot aantal keren een proces uit te voeren.
 
-Zo bestaat er een Monte-Carlo integratietechniek, waarmee je bepaalde integralen op kan lossen. Beschouw bijvoorbeeld de functie $\mathsf{f: x \mapsto \dfrac{x}{\sqrt{1+2x}}$ en de bepaalde integraal:
+Zo bestaat er een **Monte-Carlo integratietechniek**, waarmee je bepaalde integralen kan berekenen. Beschouw bijvoorbeeld de functie $$\mathsf{f: x \mapsto \dfrac{x}{\sqrt{1+2x}}$$ en de bepaalde integraal:
 
 $$
 \mathsf{I = \int_a^b f(x) \text{d}x}
 $$
 
-In plaats van de <a href="https://nl.wikipedia.org/wiki/Hoofdstelling_van_de_integraalrekening" target="_blank">hoofdstelling van de integraalrekening</a> toe te passen, kan je numeriek te werk. Men kiest binnen het interval [a, b] een groot aantal (n) willekeurige waarden $\mathsf{x_i}$ en men benadert de integraal vervolgens via:
+In plaats van de <a href="https://nl.wikipedia.org/wiki/Hoofdstelling_van_de_integraalrekening" target="_blank">hoofdstelling van de integraalrekening</a> toe te passen, kan je numeriek te werk. Men kiest binnen het interval [a, b] een groot aantal (n) willekeurige waarden $$\mathsf{x_i}$$ en men benadert de integraal vervolgens via:
 
 $$
 \mathsf{I \approx (b-a)\cdot \dfrac{1}{n}\sum_{i=1}^n f(x_i)}
