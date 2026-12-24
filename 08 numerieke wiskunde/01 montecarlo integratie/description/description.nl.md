@@ -13,10 +13,9 @@ $$
 \mathsf{I \approx (b-a)\cdot \dfrac{1}{n}\sum_{i=1}^n f(x_i)}
 $$
 
-![Een bepaalde integraal benaderen.](media/image.png "Een bepaalde integraal benaderen."){:data-caption="Een bepaalde integraal benaderen." .light-only height="350px"}
+![Een bepaalde integraal benaderen.](media/image.png "Een bepaalde integraal benaderen."){:data-caption="Een bepaalde integraal benaderen." .light-only height="300px"}
 
-![Een bepaalde integraal benaderen.](media/image_dark.png "Een bepaalde integraal benaderen."){:data-caption="Een bepaalde integraal benaderen." .dark-only height="350px"}
-
+![Een bepaalde integraal benaderen.](media/image_dark.png "Een bepaalde integraal benaderen."){:data-caption="Een bepaalde integraal benaderen." .dark-only height="300px"}
 ## Opgave
 
 Vraag aan de gebruiker (in volgorde) naar de **onder-** en **bovengrens** van de integraal. Vraag daarna naar het **aantal willekeurige waarden** die gekozen moeten worden uit dit interval. Bereken tot slot de benaderende waarde van de bepaalde integraal over dit interval.

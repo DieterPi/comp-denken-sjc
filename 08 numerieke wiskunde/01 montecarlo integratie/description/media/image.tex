@@ -1,7 +1,44 @@
-\documentclass{standalone}
-\usepackage[usenames,dvipsnames]{xcolor}
-\usepackage{amsmath, amssymb, amsthm}
-\usepackage{cmbright}
+% !TeX program = pdflatex
+% =====================================================================
+%  Monte-Carlo-integratie: elke pagina is 1 frame van de animatie
+%
+%  1. pdflatex montecarlo-integraal.tex
+%  2. pdftoppm -r 200 -png montecarlo-integraal.pdf frame
+%  3. ffmpeg -framerate 20 -pattern_type glob -i 'frame-*.png' -plays 0 -f apng montecarlo-integraal.png
+%
+%  Beide modi zonder dit bestand aan te passen:
+%     pdflatex -jobname=int-licht  "\def\modus{licht}\input{montecarlo-integraal}"
+%     pdflatex -jobname=int-donker "\def\modus{donker}\input{montecarlo-integraal}"
+% =====================================================================
+\documentclass[dvipsnames,tikz]{standalone}
+
+% ------------------------- INSTELLINGEN ------------------------------
+\providecommand{\modus}{licht}        % <<< SCHAKELAAR: licht of donker
+\providecommand{\achtergrond}{nee}      % ja = gekleurd, nee = transparant
+%   (gebruik bij "nee" in stap 2: pdftocairo -r 200 -png -transp)
+\providecommand{\aslabels}{ja}         % ja = x, y, a en b bij de assen
+\providecommand{\voorschrift}{ja}      % ja = functievoorschrift bij de grafiek
+
+\newcommand{\onder}{0.2}               % ondergrens a (beeld: -0.15 tot 1.35)
+\newcommand{\boven}{1.1}               % bovengrens b
+\newcommand{\f}[1]{(#1)/sqrt(1+2*(#1))}% de functie
+\newcommand{\ftekst}{y=\dfrac{x}{\sqrt{1+2x}}}% de functie zoals ze in beeld komt
+\newcommand{\aantalwaarden}{100}       % totaal aantal willekeurige waarden
+\newcommand{\toevalsgetal}{123}        % seed: ander getal = andere waarden
+
+% Duur in frames (20 frames = 1 seconde)
+\newcommand{\framesintro}{40}          % grafiek en oppervlakte
+\newcommand{\frameswaarde}{65}         % per voorbeeldwaarde (3 keer)
+\newcommand{\framesregen}{200}         % steeds meer waarden
+\newcommand{\frameseinde}{80}          % eindresultaat blijft staan
+% ---------------------------------------------------------------------
+
+\usepackage{amsmath}
+\usepackage{arev}
+\usepackage{xcolor}
+\usepackage{xfp}
+\usepackage{tikz}
+
 
 % SQUARTE ROOT REDEFINE
 \RequirePackage{letltxmacro}
@@ -16,21 +53,199 @@
 \renewcommand*{\sqrt}[2][\ ]{\oldsqrt[#1]{#2}}
 \makeatother
 
-\usepackage{tikz}
-\begin{document}
-	\begin{tikzpicture}[font=\small]
-		\draw[color=lightgray] (-0.5,-2.9) grid (4.9,2.9); 
-		\fill [semitransparent, LimeGreen, domain=0:1] plot    ({\x}, {\x / (sqrt(1+2*\x))}) |- (0,0);
-		
-		\draw[white, thick,-stealth] (-0.8,0) -- (5.2,0) node[above] {\footnotesize$x$}; 
-		\draw[white, thick,-stealth] (0,-3.2) -- (0,3.2) node[left] {\footnotesize$y$}; 
-		\draw[white] (1,0) node [below] {\tiny $1$};
-		\draw[white] (0,1) node [left] {\tiny $1$};
-		\draw[white] (0,0) node [below, xshift=-3pt] {\tiny $0$};
+% ------------------------- KLEUREN PER MODUS -------------------------
+\edef\modusA{\modus}\def\modusB{donker}
+\ifx\modusA\modusB
+\definecolor{papier}{HTML}{16191D}
+\definecolor{inkt}{HTML}{F2F2F2}
+\definecolor{functie}{HTML}{7BD63C}
+\definecolor{schatting}{HTML}{FFA23A}
+\newcommand{\rasterdekking}{0.10}
+\else
+\definecolor{papier}{HTML}{FFFFFF}
+\definecolor{inkt}{HTML}{22262B}
+\colorlet{functie}{PineGreen}
+\definecolor{schatting}{HTML}{C8500A}
+\newcommand{\rasterdekking}{0.12}
+\fi
+\def\ja{ja}\edef\aslabelsA{\aslabels}\edef\voorschriftA{\voorschrift}\edef\achtergrondA{\achtergrond}
 
-		\draw[overlay, LimeGreen] (3,1.3) node [above] {$y=\dfrac{x}{\sqrt{1+2x}}$};
-		
-		\clip (-0.5,-3.05) rectangle (5.05,3.05);
-		\draw[very thick,color=LimeGreen] plot[domain=-0.49:4.5, smooth, samples=150] (\x,{\x / (sqrt(1+2*\x))});
-	\end{tikzpicture}
+% ------------------------- WAARDEN VOORAF LOTEN ----------------------
+% X<i> = waarde, Y<i> = functiewaarde, G<i> = gemiddelde van de eerste i
+\newcount\teller
+\expandafter\gdef\csname S0\endcsname{0}
+\newcommand{\bewaar}[2]{%  nummer, x
+	\expandafter\xdef\csname X#1\endcsname{\fpeval{round(#2,4)}}%
+	\expandafter\xdef\csname Y#1\endcsname{\fpeval{round(\f{\csname X#1\endcsname},5)}}%
+	\expandafter\xdef\csname S#1\endcsname{\fpeval{\csname S\the\numexpr#1-1\relax\endcsname+\csname Y#1\endcsname}}%
+	\expandafter\xdef\csname G#1\endcsname{\fpeval{round(\csname S#1\endcsname/#1,5)}}%
+}
+\newcommand{\inwaarde}[1]{\fpeval{\onder+(#1)*(\boven-\onder)}}
+\bewaar{1}{\inwaarde{0.30}}            % drie voorbeeldwaarden
+\bewaar{2}{\inwaarde{0.80}}
+\bewaar{3}{\inwaarde{0.15}}
+\pgfmathsetseed{\toevalsgetal}
+\teller=4
+\loop\ifnum\teller<\numexpr\aantalwaarden+1\relax
+\pgfmathrandominteger{\toeval}{0}{10000}%
+\bewaar{\the\teller}{\inwaarde{\toeval/10000}}%
+\advance\teller by 1
+\repeat
+\newcommand{\X}[1]{\csname X#1\endcsname}
+\newcommand{\Y}[1]{\csname Y#1\endcsname}
+\newcommand{\G}[1]{\csname G#1\endcsname}
+\typeout{SCHATTING: \fpeval{(\boven-\onder)*\G{\aantalwaarden}}}
+
+% ------------------------- HULPMACRO'S -------------------------------
+% Zachte overgang van 0 naar 1: \zacht{frame}{start}{duur}
+\newcommand{\zacht}[3]{\fpeval{(max(0,min(1,(#1-(#2))/(#3))))^2*(3-2*max(0,min(1,(#1-(#2))/(#3))))}}
+\tikzset{beeld/.style={x=8cm,y=8cm},
+	staaf/.style={inkt,line width=0.9pt,opacity=0.5}}
+
+% Oude staafjes zitten in een doos die enkel aangroeit (sneller compileren)
+\newbox\stavendoos
+\newcount\indoos
+\global\setbox\stavendoos=\hbox to 0pt{\hss}
+\newcommand{\vuldoos}[1]{%
+	\ifnum#1>\indoos
+	\global\setbox\stavendoos=\hbox to 0pt{\rlap{\copy\stavendoos}%
+		\pgfpicture
+		\pgfsetstrokecolor{inkt}\pgfsetlinewidth{0.9pt}\pgfsetstrokeopacity{0.5}%
+		\teller=\indoos
+		\loop\ifnum\teller<#1\relax
+		\advance\teller by 1
+		\pgfpathmoveto{\pgfqpoint{\X{\the\teller}\dimexpr8cm\relax}{0pt}}%
+		\pgfpathlineto{\pgfqpoint{\X{\the\teller}\dimexpr8cm\relax}{\Y{\the\teller}\dimexpr8cm\relax}}%
+		\pgfusepath{stroke}%
+		\repeat
+		\pgfresetboundingbox
+		\pgfpathmoveto{\pgfpointorigin}\pgfusepath{use as bounding box}%
+		\endpgfpicture\hss}%
+	\global\indoos=#1\relax
+	\fi
+}
+\newcommand{\tekendoos}{\pgftext[left,base]{\copy\stavendoos}}
+
+% Rechthoek met breedte b-a: #1 = hoogte, #2 = dekking, #3 = deel van breedte,
+% #4 = x-waarde van waaruit hij opengaat
+\newcommand{\rechthoek}[4]{%
+	\edef\links{\fpeval{#4+(\onder-(#4))*(#3)}}\edef\rechts{\fpeval{#4+(\boven-(#4))*(#3)}}%
+	\fill[schatting,opacity=\fpeval{0.28*(#2)}] (\links,0) rectangle (\rechts,#1);
+	\draw[schatting,line width=1.6pt,opacity=#2] (\links,#1) -- (\rechts,#1);
+}
+
+% ------------------------- VASTE ONDERDELEN --------------------------
+\newcommand{\basis}[2]{%  voortgang grafiek, voortgang oppervlakte (0..1)
+	\path[use as bounding box] (-0.15,-0.12) rectangle (1.35,0.85);
+	\ifx\achtergrondA\ja \fill[papier] (-0.16,-0.13) rectangle (1.36,0.86);\fi
+	\clip (-0.15,-0.12) rectangle (1.35,0.85);
+	\draw[step=0.05,inkt,opacity=\rasterdekking] (-0.15,-0.12) grid (1.35,0.85);
+	\ifdim#2pt>0.001pt
+	\edef\tot{\fpeval{\onder+(#2)*(\boven-\onder)}}
+	\fill[functie,opacity=0.22] (\onder,0) -- plot[domain=\onder:\tot,samples=40]
+	(\x,{\f{\x}}) -- (\tot,0) -- cycle;
+	\fi
+	\draw[inkt, thick ,-stealth] (-0.13,0) -- (1.33,0);
+	\draw[inkt, thick ,-stealth] (0,-0.11) -- (0,0.83);
+	\ifx\aslabelsA\ja
+	\node[inkt,below,font=\large] at (1.31,-0.01) {$x$};
+	\node[inkt,left,font=\large] at (-0.01,0.80) {$y$};
+	\node[inkt,anchor=base,font=\large] at (\onder,-0.065) {$a$};
+	\node[inkt,anchor=base,font=\large] at (\boven,-0.065) {$b$};
+	\fi
+	\ifx\voorschriftA\ja
+	\node[functie,anchor=east,font=\large,opacity=\fpeval{max(0,2*(#1)-1)}] at (0.96,0.73) {$\ftekst$};
+	\fi
+	\ifdim#1pt>0.001pt
+	\edef\tot{\fpeval{-0.15+1.5*(#1)}}
+	\gdef\kromme{\draw[functie,line width=1.8pt] plot[domain=-0.15:\tot,samples=60] (\x,{\f{\x}});}
+	\else \gdef\kromme{}\fi
+}
+% Grenzen a en b, tot aan de grafiek; #1 = voortgang (0..1)
+\newcommand{\grenzen}[1]{%
+	\draw[inkt,dashed,line width=0.8pt,opacity=#1]
+	(\onder,0) -- (\onder,\fpeval{(#1)*\f{\onder}}) (\boven,0) -- (\boven,\fpeval{(#1)*\f{\boven}});}
+
+% ------------------------- HET VERHAAL -------------------------------
+\begin{document}
+	
+	% 1. De grafiek wordt getekend, daarna de oppervlakte van a tot b
+	\foreach \t in {1,...,\framesintro} {%
+		\begin{tikzpicture}[beeld]
+			\basis{\zacht{\t}{0}{20}}{\zacht{\t}{16}{20}}
+			\grenzen{\zacht{\t}{12}{10}}
+			\kromme
+		\end{tikzpicture}%
+	}
+	
+	% 2. Voorbeeldwaarden: x kiezen, f(x) meten, rechthoek (b-a).f(x) tekenen
+	%    en die uitmiddelen met de vorige
+	\foreach \nr in {1,2,3} {%
+		\edef\vorig{\the\numexpr\nr-1\relax}%
+		\foreach \t in {1,...,\frameswaarde} {%
+			\begin{tikzpicture}[beeld]
+				\basis{1}{1}\grenzen{1}
+				\edef\sch{\zacht{\t}{42}{16}}% 0 = nog apart, 1 = samengevoegd
+				\ifnum\nr>1
+				\foreach \i in {1,...,\vorig} {\draw[staaf] (\X{\i},0) -- (\X{\i},\Y{\i});}
+				\rechthoek{\fpeval{\G{\vorig}+\sch*(\G{\nr}-\G{\vorig})}}{1}{1}{\onder}
+				\fi
+				\ifdim\sch pt<1pt
+				\rechthoek{\fpeval{\Y{\nr}+\sch*(\G{\nr}-\Y{\nr})}}{\zacht{\t}{18}{4}}{\zacht{\t}{18}{14}}{\X{\nr}}
+				\else\ifnum\nr=1 \rechthoek{\G{1}}{1}{1}{\onder}\fi\fi
+				\kromme
+				\draw[inkt,line width=1.4pt,opacity=\fpeval{1-0.5*\sch}]
+				(\X{\nr},0) -- (\X{\nr},\fpeval{\Y{\nr}*\zacht{\t}{6}{12}});
+				\draw[inkt,line width=1pt,opacity=\fpeval{1-\zacht{\t}{6}{6}}]
+				(\X{\nr},0) circle[radius=\fpeval{0.1+0.5*(1-\zacht{\t}{0}{10})}cm];
+				\fill[inkt] (\X{\nr},0) circle[radius=\fpeval{2.6*\zacht{\t}{0}{5}*(1-\sch)}pt];
+				\fill[inkt] (\X{\nr},\Y{\nr}) circle[radius=\fpeval{3*\zacht{\t}{15}{4}*(1-\sch)}pt];
+			\end{tikzpicture}%
+		}%
+	}
+	
+	% 3. Steeds meer waarden; de rechthoek volgt het gemiddelde (licht gedempt)
+	\xdef\hoogte{\G{3}}
+	\foreach \t in {1,...,\framesregen} {%
+		\foreach \k in {0,...,5} {%
+			\expandafter\xdef\csname N\k\endcsname{%
+				\fpeval{round(3*(\aantalwaarden/3)^(max(0,\t-\k)/\framesregen))}}}%
+		\xdef\hoogte{\fpeval{round(\hoogte+0.3*(\G{\csname N0\endcsname}-\hoogte),5)}}%
+		\vuldoos{\csname N5\endcsname}%
+		\begin{tikzpicture}[beeld]
+			\basis{1}{1}\grenzen{1}
+			\tekendoos
+			\rechthoek{\hoogte}{1}{1}{\onder}
+			\kromme
+			% de waarden van de laatste 5 frames groeien nog
+			\foreach \k in {0,...,4} {%
+				\edef\van{\the\numexpr\csname N\the\numexpr\k+1\relax\endcsname+1\relax}%
+				\edef\tot{\csname N\k\endcsname}%
+				\ifnum\van>\tot\else
+				\foreach \i in {\van,...,\tot} {%
+					\draw[inkt,line width=1pt,opacity=\fpeval{0.9-0.08*\k}]
+					(\X{\i},0) -- (\X{\i},\fpeval{\Y{\i}*(\k+1)/5});
+					\fill[inkt] (\X{\i},\fpeval{\Y{\i}*(\k+1)/5}) circle[radius=\fpeval{2.6-0.4*\k}pt];}%
+				\fi
+			}
+		\end{tikzpicture}%
+	}
+	
+	% 4. De staafjes vervagen: rechthoek en gebied onder de grafiek blijven over
+	\vuldoos{\aantalwaarden}
+	\foreach \t in {1,...,\frameseinde} {%
+		\xdef\hoogte{\fpeval{round(\hoogte+0.3*(\G{\aantalwaarden}-\hoogte),5)}}%
+		\begin{tikzpicture}[beeld]
+			\basis{1}{1}\grenzen{1}
+			\edef\weg{\zacht{\t}{12}{20}}
+			\ifdim\weg pt<1pt
+			\begin{scope}[transparency group,opacity=\fpeval{1-\weg}]\tekendoos\end{scope}
+			\fi
+			\rechthoek{\hoogte}{1}{1}{\onder}
+			\kromme
+			\ifx\achtergrondA\ja
+			\fill[papier,opacity=\zacht{\t}{\frameseinde-10}{10}] (-0.16,-0.13) rectangle (1.36,0.86);
+			\fi
+		\end{tikzpicture}%
+	}
 \end{document}
