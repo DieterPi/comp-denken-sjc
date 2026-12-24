@@ -1,0 +1,62 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - expression: kaarten(1)
+      return: 2
+  - testcases:
+    - expression: kaarten(2)
+      return: 7
+  - testcases:
+    - expression: kaarten(3)
+      return: 15
+  - testcases:
+    - expression: kaarten(4)
+      return: 26
+  - testcases:
+    - expression: kaarten(5)
+      return: 40
+  - testcases:
+    - expression: kaarten(6)
+      return: 57
+  - testcases:
+    - expression: kaarten(7)
+      return: 77
+  - testcases:
+    - expression: kaarten(8)
+      return: 100
+  - testcases:
+    - expression: kaarten(9)
+      return: 126
+  - testcases:
+    - expression: kaarten(10)
+      return: 155
+  - testcases:
+    - expression: kaarten(11)
+      return: 187
+  - testcases:
+    - expression: kaarten(12)
+      return: 222
+  - testcases:
+    - expression: kaarten(13)
+      return: 260
+  - testcases:
+    - expression: kaarten(14)
+      return: 301
+  - testcases:
+    - expression: kaarten(15)
+      return: 345
+  - testcases:
+    - expression: kaarten(16)
+      return: 392
+  - testcases:
+    - expression: kaarten(17)
+      return: 442
+  - testcases:
+    - expression: kaarten(18)
+      return: 495
+  - testcases:
+    - expression: kaarten(19)
+      return: 551
+  - testcases:
+    - expression: kaarten(20)
+      return: 610

@@ -1,18 +1,24 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "doctest"
-  },
   "description": {
     "names": {
-      "nl": "Tupels"
+      "nl": "Kaartenhuisje"
+    }
+  },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml",
+    "options": {
+      "linter": false
     }
   },
   "labels": [
-
+    "Functies",
+    "Recursie"
   ],
   "access": "public",
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "internals": {
     "token": "294Jrviw3q8EQjHg8W3jbIiK8t_j7KxbTsQPUzGQKiXwTQepuMJYnf6mBiRuhrWR",
     "_info": "These fields are used for internal bookkeeping in Dodona, please do not change them."

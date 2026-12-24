@@ -1,4 +1,0 @@
-import 
-
-def afstand( coordinaat ):
-    
