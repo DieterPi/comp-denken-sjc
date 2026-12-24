@@ -21,7 +21,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 0 tot 1 bedraagt 0.300558"
+                  "data": "De bepaalde integraal van f van 0 tot 1 bedraagt 0.300558\n"
                 }
               }
             }
@@ -45,7 +45,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 0 tot 1 bedraagt 0.335581"
+                  "data": "De bepaalde integraal van f van 0 tot 1 bedraagt 0.335581\n"
                 }
               }
             }
@@ -69,7 +69,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 0 tot 1 bedraagt 0.332994"
+                  "data": "De bepaalde integraal van f van 0 tot 1 bedraagt 0.332994\n"
                 }
               }
             }
@@ -93,7 +93,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 1 tot 0 bedraagt -0.332571"
+                  "data": "De bepaalde integraal van f van 1 tot 0 bedraagt -0.332571\n"
                 }
               }
             }
@@ -117,7 +117,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 0 tot 3 bedraagt 2.096189"
+                  "data": "De bepaalde integraal van f van 0 tot 3 bedraagt 2.096189\n"
                 }
               }
             }
@@ -141,7 +141,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 8 tot 14 bedraagt 13.717445"
+                  "data": "De bepaalde integraal van f van 8 tot 14 bedraagt 13.717445\n"
                 }
               }
             }
@@ -165,7 +165,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 8 tot 13 bedraagt 11.162032"
+                  "data": "De bepaalde integraal van f van 8 tot 13 bedraagt 11.162032\n"
                 }
               }
             }
@@ -189,7 +189,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 13 tot 3 bedraagt -19.015906"
+                  "data": "De bepaalde integraal van f van 13 tot 3 bedraagt -19.015906\n"
                 }
               }
             }
@@ -213,7 +213,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 10 tot 9 bedraagt -2.123442"
+                  "data": "De bepaalde integraal van f van 10 tot 9 bedraagt -2.123442\n"
                 }
               }
             }
@@ -237,7 +237,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 10 tot 13 bedraagt 7.036619"
+                  "data": "De bepaalde integraal van f van 10 tot 13 bedraagt 7.036619\n"
                 }
               }
             }
@@ -261,7 +261,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 9 tot 4 bedraagt -8.621028"
+                  "data": "De bepaalde integraal van f van 9 tot 4 bedraagt -8.621028\n"
                 }
               }
             }
@@ -285,7 +285,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 11 tot 1 bedraagt -15.972325"
+                  "data": "De bepaalde integraal van f van 11 tot 1 bedraagt -15.972325\n"
                 }
               }
             }
@@ -309,7 +309,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 9 tot 13 bedraagt 9.159255"
+                  "data": "De bepaalde integraal van f van 9 tot 13 bedraagt 9.159255\n"
                 }
               }
             }
@@ -333,7 +333,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 12 tot 1 bedraagt -18.324672"
+                  "data": "De bepaalde integraal van f van 12 tot 1 bedraagt -18.324672\n"
                 }
               }
             }
@@ -357,7 +357,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 7 tot 4 bedraagt -4.760257"
+                  "data": "De bepaalde integraal van f van 7 tot 4 bedraagt -4.760257\n"
                 }
               }
             }
@@ -381,7 +381,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 8 tot 9 bedraagt 2.003621"
+                  "data": "De bepaalde integraal van f van 8 tot 9 bedraagt 2.003621\n"
                 }
               }
             }
@@ -405,7 +405,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 11 tot 10 bedraagt -2.238363"
+                  "data": "De bepaalde integraal van f van 11 tot 10 bedraagt -2.238363\n"
                 }
               }
             }
@@ -429,7 +429,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 1 tot 15 bedraagt 25.945878"
+                  "data": "De bepaalde integraal van f van 1 tot 15 bedraagt 25.945878\n"
                 }
               }
             }
@@ -453,7 +453,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 6 tot 15 bedraagt 19.97385"
+                  "data": "De bepaalde integraal van f van 6 tot 15 bedraagt 19.97385\n"
                 }
               }
             }
@@ -477,7 +477,7 @@
               "output": {
                 "stdout": {
                   "type": "text",
-                  "data": "De bepaalde integraal van f van 10 tot 12 bedraagt 4.585377"
+                  "data": "De bepaalde integraal van f van 10 tot 12 bedraagt 4.585377\n"
                 }
               }
             }
