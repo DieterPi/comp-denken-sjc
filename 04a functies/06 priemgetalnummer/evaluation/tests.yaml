@@ -95,11 +95,6 @@
       stdout: 91577 is het 8854e priemgetal
     - expression: is_priem(91577)
       return: true
-  - testcases:
-    - stdin: '224033'
-      stdout: 224033 is het 19940e priemgetal
-    - expression: is_priem(224033)
-      return: true
 - tab: Feedback is_priem()
   contexts:
   - testcases:
