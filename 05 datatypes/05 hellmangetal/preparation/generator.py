@@ -96,7 +96,7 @@ for i in range(len(cases)):
 
     # generate test expression
     temperaturen = list(map(float, test[0].split()))
-    expression_name = f"hellman(\"{test[0]}\")"
+    expression_name = f"hellman({temperaturen})"
     result = module.hellman(temperaturen)
     
     print(result)
