@@ -4,7 +4,7 @@ Het bekendste voorbeeld is 3 435 want 3 435 = 3³ + 4⁴ + 3³ + 5⁵. Men n
 
 Men gebruikt hierbij de afspraak dat 0⁰ = 0. Bij het getal 2 105 berekent men de Münchhausensom dus als 2² + 1¹ + 0⁰ + 5⁵.
 
-De naam komt van het fictieve Duitse personage Baron von Münchhausen, die zichzelf uit problemen kon halen door zich aan zijn eigen haar omhoog te trekken. Je ziet hier hieronder verfilmd in *"The Adventures of Baron Munchausen"* uit 1988.
+De naam komt van het fictieve Duitse personage Baron von Münchhausen, die zichzelf uit problemen kon halen door zich aan zijn eigen haar omhoog te trekken. Je ziet het hieronder verfilmd in *"The Adventures of Baron Munchausen"* uit 1988.
 
 <div class="hidden-print">
     <div class="dodona-centered-group">
