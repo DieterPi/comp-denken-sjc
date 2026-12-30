@@ -1,0 +1,131 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '2'
+      stdout: 2 is het 1e priemgetal
+    - expression: is_priem(2)
+      return: true
+  - testcases:
+    - stdin: '3'
+      stdout: 3 is het 2e priemgetal
+    - expression: is_priem(3)
+      return: true
+  - testcases:
+    - stdin: '7'
+      stdout: 7 is het 4e priemgetal
+    - expression: is_priem(7)
+      return: true
+  - testcases:
+    - stdin: '17'
+      stdout: 17 is het 7e priemgetal
+    - expression: is_priem(17)
+      return: true
+  - testcases:
+    - stdin: '29'
+      stdout: 29 is het 10e priemgetal
+    - expression: is_priem(29)
+      return: true
+  - testcases:
+    - stdin: '41'
+      stdout: 41 is het 13e priemgetal
+    - expression: is_priem(41)
+      return: true
+  - testcases:
+    - stdin: '61'
+      stdout: 61 is het 18e priemgetal
+    - expression: is_priem(61)
+      return: true
+  - testcases:
+    - stdin: '67'
+      stdout: 67 is het 19e priemgetal
+    - expression: is_priem(67)
+      return: true
+  - testcases:
+    - stdin: '71'
+      stdout: 71 is het 20e priemgetal
+    - expression: is_priem(71)
+      return: true
+  - testcases:
+    - stdin: '79'
+      stdout: 79 is het 22e priemgetal
+    - expression: is_priem(79)
+      return: true
+  - testcases:
+    - stdin: '137'
+      stdout: 137 is het 33e priemgetal
+    - expression: is_priem(137)
+      return: true
+  - testcases:
+    - stdin: '491'
+      stdout: 491 is het 94e priemgetal
+    - expression: is_priem(491)
+      return: true
+  - testcases:
+    - stdin: '773'
+      stdout: 773 is het 137e priemgetal
+    - expression: is_priem(773)
+      return: true
+  - testcases:
+    - stdin: '2027'
+      stdout: 2027 is het 307e priemgetal
+    - expression: is_priem(2027)
+      return: true
+  - testcases:
+    - stdin: '4621'
+      stdout: 4621 is het 624e priemgetal
+    - expression: is_priem(4621)
+      return: true
+  - testcases:
+    - stdin: '5171'
+      stdout: 5171 is het 689e priemgetal
+    - expression: is_priem(5171)
+      return: true
+  - testcases:
+    - stdin: '5783'
+      stdout: 5783 is het 759e priemgetal
+    - expression: is_priem(5783)
+      return: true
+  - testcases:
+    - stdin: '8377'
+      stdout: 8377 is het 1049e priemgetal
+    - expression: is_priem(8377)
+      return: true
+  - testcases:
+    - stdin: '91577'
+      stdout: 91577 is het 8854e priemgetal
+    - expression: is_priem(91577)
+      return: true
+  - testcases:
+    - stdin: '224033'
+      stdout: 224033 is het 19940e priemgetal
+    - expression: is_priem(224033)
+      return: true
+- tab: Feedback is_priem()
+  contexts:
+  - testcases:
+    - expression: is_priem(2)
+      return: true
+  - testcases:
+    - expression: is_priem(3)
+      return: true
+  - testcases:
+    - expression: is_priem(4)
+      return: false
+  - testcases:
+    - expression: is_priem(5)
+      return: true
+  - testcases:
+    - expression: is_priem(6)
+      return: false
+  - testcases:
+    - expression: is_priem(7)
+      return: true
+  - testcases:
+    - expression: is_priem(8)
+      return: false
+  - testcases:
+    - expression: is_priem(9)
+      return: false
+  - testcases:
+    - expression: is_priem(10)
+      return: false

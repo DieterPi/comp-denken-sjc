@@ -1,18 +1,22 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "doctest"
-  },
   "description": {
     "names": {
-      "nl": "Drieklank (oefening)"
+      "nl": "Priem volgnummer"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "Begrendse herhaling",
+    "for-lus",
+    "Functies"
   ],
   "access": "public",
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "internals": {
     "token": "tupngcU6yP_7g3JQSrHh4YucnGYUVTmwdCIvRSmMf5iHyJKBGaSg6ZsPe8iMJSzv",
     "_info": "These fields are used for internal bookkeeping in Dodona, please do not change them."
