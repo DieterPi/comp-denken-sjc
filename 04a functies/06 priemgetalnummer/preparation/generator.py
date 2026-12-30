@@ -41,11 +41,11 @@ def is_priem(getal):
     return priem
 
 # generate test data
-ntests= 20
+ntests= 25
 cases = [(7,),(2027,),(2,)]
 
 while len(cases) < ntests:
-    e = random.randint(0,5)
+    e = random.randint(0,4)
     getal = random.randint(10**e, 10**(e+1))
     if is_priem(getal):
         case = (getal, )
@@ -89,18 +89,22 @@ for i in range(len(cases)):
         if not(line.startswith('Geef') or line.startswith("Zal")):
             print(line)
             outputtxt += line
-            
+ 
     testcase = { input: stdin, output: outputtxt }            
     yamldata[0]['contexts'][i]["testcases"].append( testcase)
-
-    # generate test expression
-    expression_name = f"is_priem({test[0]})"
-    result = module.is_priem(test[0])
-    
-    print(result)
-    # setup for return expressions
-    testcase = { "expression": expression_name, "return": result }
-    yamldata[0]['contexts'][i]["testcases"].append( testcase)
-
+ 
+    getal = test[0]
+    aantal = 0
+    while (getal >= 2 and aantal < 5):
+        # generate test expression
+        expression_name = f"is_priem({getal})"
+        result = module.is_priem(getal)
+        
+        print(result)
+        # setup for return expressions
+        testcase = { "expression": expression_name, "return": result }
+        yamldata[0]['contexts'][i]["testcases"].append( testcase)
+        getal -= 1
+        aantal += 1
 
 write_yaml(yamldata)
