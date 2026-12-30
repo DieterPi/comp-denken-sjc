@@ -1,17 +1,22 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "output"
-  },
   "description": {
     "names": {
-      "nl": "Rijen (oefening)"
+      "nl": "Automorfe getallen"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "while-lus",
+    "Voorwaardelijke herhaling",
+    "gehele deling",
+    "modulo"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "32ghiyhXAdyQdZUqUKFsNbNjxN5tTQME_3FKuR7n6jZy39QKYt4S35ZdTMIEAjZK",

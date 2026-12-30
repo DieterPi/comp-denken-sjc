@@ -1,0 +1,77 @@
+- tab: Feedback
+  contexts:
+  - testcases:
+    - stdin: '2'
+      stdout: "2 is niet automorf.\n"
+  - testcases:
+    - stdin: '4'
+      stdout: "4 is niet automorf.\n"
+  - testcases:
+    - stdin: '5'
+      stdout: "5 is automorf.\n"
+  - testcases:
+    - stdin: '6'
+      stdout: "6 is automorf.\n"
+  - testcases:
+    - stdin: '8'
+      stdout: "8 is niet automorf.\n"
+  - testcases:
+    - stdin: '11'
+      stdout: "11 is niet automorf.\n"
+  - testcases:
+    - stdin: '25'
+      stdout: "25 is automorf.\n"
+  - testcases:
+    - stdin: '41'
+      stdout: "41 is niet automorf.\n"
+  - testcases:
+    - stdin: '54'
+      stdout: "54 is niet automorf.\n"
+  - testcases:
+    - stdin: '76'
+      stdout: "76 is automorf.\n"
+  - testcases:
+    - stdin: '376'
+      stdout: "376 is automorf.\n"
+  - testcases:
+    - stdin: '625'
+      stdout: "625 is automorf.\n"
+  - testcases:
+    - stdin: '9376'
+      stdout: "9376 is automorf.\n"
+  - testcases:
+    - stdin: '9836'
+      stdout: "9836 is niet automorf.\n"
+  - testcases:
+    - stdin: '30482'
+      stdout: "30482 is niet automorf.\n"
+  - testcases:
+    - stdin: '30836'
+      stdout: "30836 is niet automorf.\n"
+  - testcases:
+    - stdin: '90625'
+      stdout: "90625 is automorf.\n"
+  - testcases:
+    - stdin: '109376'
+      stdout: "109376 is automorf.\n"
+  - testcases:
+    - stdin: '204456'
+      stdout: "204456 is niet automorf.\n"
+  - testcases:
+    - stdin: '209221'
+      stdout: "209221 is niet automorf.\n"
+  - testcases:
+    - stdin: '429499'
+      stdout: "429499 is niet automorf.\n"
+  - testcases:
+    - stdin: '458447'
+      stdout: "458447 is niet automorf.\n"
+  - testcases:
+    - stdin: '2890625'
+      stdout: "2890625 is automorf.\n"
+  - testcases:
+    - stdin: '6625426'
+      stdout: "6625426 is niet automorf.\n"
+  - testcases:
+    - stdin: '7109376'
+      stdout: "7109376 is automorf.\n"
