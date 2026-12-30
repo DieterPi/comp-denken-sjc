@@ -1,17 +1,21 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "output"
-  },
   "description": {
     "names": {
-      "nl": "Lijsten"
+      "nl": "Hellmangetal"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "lijsten",
+    "begrensde herhaling",
+    "for-lus"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "VzKIRUYfK3zpQmRPkfAr4u7kNXeqkKxvtwY_YJJ4fyRuX7m7i3ZhkNZHNFdkfKQW",
