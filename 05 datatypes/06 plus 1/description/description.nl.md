@@ -8,12 +8,12 @@ Schrijf een functie `plus_een(lijst)` die gegeven zo'n lijst een nieuwe lijst re
 
 
 #### Voorbeelden
-```
+```python
 >>> plus_een([1, 2, 3])
 [1, 2, 4]
 ```
 
-```
+```python
 >>> plus_een([5, 9, 9])
 [6, 0, 0]
 ```
