@@ -1,17 +1,24 @@
 {
   "type": "exercise",
   "programming_language": "python",
-  "evaluation": {
-    "pythia_judge": "doctest"
-  },
   "description": {
     "names": {
-      "nl": "Driehoeksgetal (oefening)"
+      "nl": "Plus 1"
     }
   },
+  "evaluation": {
+    "handler": "tested",
+    "test_suite": "tests.yaml"
+  },
   "labels": [
-
+    "lijsten",
+    "begrensde herhaling",
+    "for-lus",
+    "modulo",
+    "voorwaardelijke herhaling",
+    "while-lus"
   ],
+  "contact": "Dieter V <dieter.vanderfaeillie@sjcaalst.be>",
   "access": "public",
   "internals": {
     "token": "EdRHHSyha-r99mqdn8HSDhHTe3jbI_bziBKVEzEmEa6MIdRVmWWf_rAxIjhIazvk",
